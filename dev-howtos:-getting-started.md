@@ -57,6 +57,7 @@ Whenever you want to push code, do this:
 > git push pagoda master
 
 You will be prompted for your SSH passphrase.  Once you enter it, the commit should succeed, and pagoda should automatically start initializing your box.  This should look something like:
+
 > _______________________
 > BUILDING INFRASTRUCTURE
 > """""""""""""""""""""""
