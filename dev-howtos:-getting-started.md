@@ -42,7 +42,7 @@ git merge upstream/master
 ```
 3. Add the pagoda repository as a git remote named "pagoda", so you can push to your Pagoda Box to test your code:
 ```bash
-git remote add pagoda git@git.pagodabox.com:cgolubi1-buttonmen.git
+git remote add pagoda git@git.pagodabox.com:$username-buttonmen.git
 ```
 
 ## Test pushing your code 
