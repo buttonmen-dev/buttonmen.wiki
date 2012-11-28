@@ -11,18 +11,18 @@ We are provisionally planning to use this repo and <http://pagodabox.com> for te
 
 1. Login to github
 2. Browse to the main buttonmen repository: <https://github.com/buttonmen-dev/buttonmen>
-3. Click the "Fork" button, and follow the instructions.  For convenience, name your primary fork "buttonmen" also, so it will show up at: https://github.com/_$yourusername_/buttonmen
+3. Click the "Fork" button, and follow the instructions.  For convenience, name your primary fork "buttonmen" also, so it will show up at: https://github.com/$yourusername/buttonmen
 
 ## Setup an (empty) application at Pagoda Box
 
 1. Login to Pagoda Box
 2. At <https://dashboard.pagodabox.com/>, click "Start New Application":
   * How to start: Empty repo
-  * Name: _$yourusername_-buttonmen
+  * Name: $yourusername-buttonmen
   * Launch
 3. On the dashboard page where you are now, you'll find a place to upload an SSH public key.  Create a new key if you need to, or upload an existing one.  _(This is the key which you'll use to push from your local git clone to the shared repo, so the private key should be on the machine where you are doing your development, e.g. your desktop or laptop.)_
-4. Go to the admin options for your pagoda repo: https://dashboard.pagodabox.com/apps/_$yourusername_-buttonmen/edit
-5. Enable SSH login and set a password.  ''This will allow you to SSH into _$yourusername_-buttonmen@pagodabox.com and look at your PHP and Apache error logs.''
+4. Go to the admin options for your pagoda repo: https://dashboard.pagodabox.com/apps/$yourusername-buttonmen/edit
+5. Enable SSH login and set a password.  ''This will allow you to SSH into $yourusername-buttonmen@pagodabox.com and look at your PHP and Apache error logs.''
 
 
 ## Setup your git development environment
@@ -35,32 +35,35 @@ username=<your username>
 git clone https://github.com/$username/buttonmen.git
 ```
 2. Add the primary fork as a git remote named "upstream", so you'll be able to merge in other people's changes:
-
-> git remote add upstream https://github.com/buttonmen-dev/buttonmen.git
-> git fetch upstream
-> git merge upstream/master
-
+```bash
+git remote add upstream https://github.com/buttonmen-dev/buttonmen.git
+git fetch upstream
+git merge upstream/master
+```
 3. Add the pagoda repository as a git remote named "pagoda", so you can push to your Pagoda Box to test your code:
-
-> git remote add pagoda git@git.pagodabox.com:cgolubi1-buttonmen.git
+```bash
+git remote add pagoda git@git.pagodabox.com:cgolubi1-buttonmen.git
+```
 
 ## Test pushing your code 
 
 Whenever you want to push code, do this:
 
 1. Make any changes you want, and commit them:
-
-> git commit ...
-
+```bash
+git commit ...
+```
 2. Push the changes to pagoda:
-
-> git push pagoda master
+```bash
+git push pagoda master
+```
 
 You will be prompted for your SSH passphrase.  Once you enter it, the commit should succeed, and pagoda should automatically start initializing your box.  This should look something like:
+```bash
+_______________________
+BUILDING INFRASTRUCTURE
+"""""""""""""""""""""""
+  +> Init submodules
+```
 
-> _______________________
-> BUILDING INFRASTRUCTURE
-> """""""""""""""""""""""
->   +> Init submodules
-
-Once it's done, you can browse to http://_$yourusername_-buttonmen.pagodabox.com, and look at your dev site.
+Once it's done, you can browse to http://$yourusername-buttonmen.pagodabox.com, and look at your dev site.
