@@ -30,10 +30,10 @@ We are provisionally planning to use this repo and <http://pagodabox.com> for te
 Do all of this on your desktop or laptop, or wherever you will be doing local development.
 
 1. Clone a copy of your forked repository:
-
-> username=<your username>
-> git clone https://github.com/$username/buttonmen.git
-
+```bash
+username=<your username>
+git clone https://github.com/$username/buttonmen.git
+```
 2. Add the primary fork as a git remote named "upstream", so you'll be able to merge in other people's changes:
 
 > git remote add upstream https://github.com/buttonmen-dev/buttonmen.git
