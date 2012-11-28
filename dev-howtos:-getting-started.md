@@ -21,9 +21,6 @@ We are provisionally planning to use this repo and <http://pagodabox.com> for te
   * Name: $yourusername-buttonmen
   * Launch
 3. On the dashboard page where you are now, you'll find a place to upload an SSH public key.  Create a new key if you need to (http://help.pagodabox.com/customer/portal/articles/200927#setup-ssh-keys), or upload an existing one.  _(This is the key which you'll use to push from your local git clone to the shared repo, so the private key should be on the machine where you are doing your development, e.g. your desktop or laptop.)_
-4. Go to the admin options for your pagoda repo: https://dashboard.pagodabox.com/apps/$yourusername-buttonmen/edit
-5. Enable SSH login and set a password.  _This will allow you to SSH into $yourusername-buttonmen@pagodabox.com and look at your PHP and Apache error logs._
-
 
 ## Setup your git development environment
 
@@ -67,3 +64,10 @@ BUILDING INFRASTRUCTURE
 ```
 
 Once it's done, you can browse to http://$yourusername-buttonmen.pagodabox.com, and look at your dev site.
+
+## Setup SSH access to your Pagoda Box instance for debugging
+
+This is a one-time step (you won't need to redo it when you make new git commits).  It is optional, and will allow you to SSH into $yourusername-buttonmen@pagodabox.com and look at your PHP and Apache error logs.
+
+1. Go to the admin options for your pagoda repo: https://dashboard.pagodabox.com/apps/$yourusername-buttonmen/edit
+2. Enable SSH login and set a password.
