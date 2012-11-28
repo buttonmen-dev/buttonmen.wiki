@@ -33,6 +33,7 @@ git clone https://github.com/$username/buttonmen.git
 ```
 2. Add the primary fork as a git remote named "upstream", so you'll be able to merge in other people's changes:
 ```bash
+cd buttonmen
 git remote add upstream https://github.com/buttonmen-dev/buttonmen.git
 git fetch upstream
 git merge upstream/master
