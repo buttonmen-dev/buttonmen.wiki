@@ -1,3 +1,4 @@
 # Howtos for Buttonmen developers
 
-* [How to get started](https://github.com/buttonmen-dev/buttonmen/wiki/dev-howtos:-getting-started)
+* [[How to get started|dev howtos: getting started]]
+* [[Coding style|dev howtos: coding style]]
