@@ -1,3 +1,3 @@
 # Guide for ButtonWeavers
-* [[How to get started|dev howtos: getting started]]
-* [[Coding style|dev howtos: coding style]]
+* [[How to get started|developer guide: getting started]]
+* [[Coding style|developer guide: coding style]]
