@@ -8,6 +8,7 @@ We will use [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepte
 # Naming
 * camelCase for class names
 * lower_under for method names
+* lower_under for variable names
 
 # Whitespace
 * indentation of 4 spaces
