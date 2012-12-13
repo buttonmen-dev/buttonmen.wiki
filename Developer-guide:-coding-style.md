@@ -12,9 +12,10 @@ We will use [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepte
 
 # Whitespace
 * indentation of 4 spaces
-* no horizontal whitespace inside parentheses
+* no horizontal whitespace padding the inside of parentheses
 * no space after function names
 * single space after control keywords
+* single space after commas
 
 # Other
 * TRUE/FALSE/NULL all in uppercase
