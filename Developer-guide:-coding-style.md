@@ -6,7 +6,7 @@ We will use [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepte
 * control structure braces are always used, even for single line statements
 
 # Naming
-* camelCase for class names
+* StudlyCaps for class names
 * lower_under for method names
 * camelCase for variable names
 
