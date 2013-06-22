@@ -64,7 +64,7 @@ BUILDING INFRASTRUCTURE
   +> Init submodules
 ```
 
-Once it's done, you can browse to http://$yourusername-buttonmen.pagodabox.com, and look at your dev site.
+Once it's done, you can browse to http://$yourusername-buttonmen.gopagoda.com, and look at your dev site.
 
 ## Setup SSH access to your Pagoda Box instance for debugging
 
