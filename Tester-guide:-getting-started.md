@@ -2,7 +2,7 @@
 
 ## Get a Github account
 
-1. Sign up for a Github account at: <https://github.com/signup>
+1. Sign up for a Github account at: <https://github.com/signup>.
 
 ## Watch the repository (optional)
 
