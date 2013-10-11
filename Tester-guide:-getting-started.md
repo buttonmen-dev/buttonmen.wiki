@@ -31,7 +31,7 @@
     * add a description of the issue, how and when it occurs, possible workarounds, etc.
     * add appropriate labels (mostly, this will be 'bug' or 'enhancement')
 
-The developer team will assign issues to specific developers and milestones, so you don't have to worry about this.
+The developer team will assign issues to specific developers and milestones, so you don't have to worry about these drop-downs.
 
 # Chat on the IRC channel
 
