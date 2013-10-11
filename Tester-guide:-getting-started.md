@@ -20,16 +20,16 @@
 
 1. Go to <https://github.com/buttonmen-dev/buttonmen/issues>.
 2. Find any issues that may be similar to your issue, using the search box at the top of the page.
-3(a) If your issue has already been reported:
-- read the previous issue carefully
-- add new information to the issue report if possible, including any new keywords
-- if the issue has been closed, reopen the issue
-- add appropriate labels (mostly, this will be 'bug' or 'enhancement')
-3(b) If your issue has not yet been reported:
-- create a new issue
-- add a title that is short, descriptive, and has a number of important keywords
-- add a description of the issue, how and when it occurs, possible workarounds, etc.
-- add appropriate labels (mostly, this will be 'bug' or 'enhancement')
+3. If your issue has already been reported:
+    * read the previous issue carefully
+    * add new information to the issue report if possible, including any new keywords
+    * if the issue has been closed, reopen the issue
+    * add appropriate labels (mostly, this will be 'bug' or 'enhancement')
+4. If your issue has not yet been reported:
+    * create a new issue
+    * add a title that is short, descriptive, and has a number of important keywords
+    * add a description of the issue, how and when it occurs, possible workarounds, etc.
+    * add appropriate labels (mostly, this will be 'bug' or 'enhancement')
 
 The issues will be assigned by the developers, so you don't have to worry about this.
 
