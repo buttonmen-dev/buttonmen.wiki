@@ -1,9 +1,34 @@
 # How to start testing
 
-## Get some accounts
+## Get a Github account
 
-1. Sign up for a github account at: <https://github.com/signup>
+1. Sign up for a Github account at: <https://github.com/signup>
 
 ## Watch the repository (optional)
 
-1. Go to <https://github.com/buttonmen-dev/buttonmen> and click the "Watch" button at the top right. This will keep you up to date with changes to the repository.
+1. Go to <https://github.com/buttonmen-dev/buttonmen> and click the "Watch" button. This will keep you up to date with changes to the repository.
+
+## Play the game
+
+1. Go to ...
+2. Create one or more users if necessary ...
+3. Login ...
+4. Create one or more games ...
+5. Try to beat people up!
+
+## Report issues
+
+1. Go to <https://github.com/buttonmen-dev/buttonmen/issues>.
+2. Find any issues that may be similar to your issue, using the search box at the top of the page.
+3(a) If your issue has already been reported:
+- read the previous issue carefully
+- add new information to the issue report if possible, including any new keywords
+- if the issue has been closed, reopen the issue
+- add appropriate labels (mostly, this will be 'bug' or 'enhancement')
+3(b) If your issue has not yet been reported:
+- create a new issue
+- add a title that is short, descriptive, and has a number of important keywords
+- add a description of the issue, how and when it occurs, possible workarounds, etc.
+- add appropriate labels (mostly, this will be 'bug' or 'enhancement')
+
+The issues will be assigned by the developers, so you don't have to worry about this.
