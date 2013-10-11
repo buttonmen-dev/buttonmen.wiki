@@ -32,3 +32,8 @@
 - add appropriate labels (mostly, this will be 'bug' or 'enhancement')
 
 The issues will be assigned by the developers, so you don't have to worry about this.
+
+# Chat on the IRC channel
+
+The development team have been using IRC to chat in real time. This is also open to testers. If you want to find us, here's where we hang out:
+  irc.freenode.net, channel #buttonmen
