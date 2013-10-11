@@ -1,4 +1,4 @@
-# How to get started developing 
+# How to start developing 
 
 We are provisionally planning to use this repo and <http://pagodabox.com> for testing.  Here's how to get started.
 
