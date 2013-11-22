@@ -5,11 +5,11 @@ For the most up-to-date list of skills supported, see the function skill_name_ab
 
 Currently, we support:
 
-* 'Berserk' => 'B',
-* 'Null' => 'n',
-* 'Poison' => 'p',
-* 'Queer' => 'q',
-* 'Shadow' => 's',
-* 'Speed' => 'z',
-* 'Trip' => 't',
-* 'Value' => 'v'
+* B : Berserk
+* n : Null
+* p : Poison
+* q : Queer
+* s : Shadow
+* z : Speed
+* t : Trip
+* v : Value
