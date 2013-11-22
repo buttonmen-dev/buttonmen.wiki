@@ -13,3 +13,5 @@ Currently, we support:
 * z : Speed
 * t : Trip
 * v : Value
+
+As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the game, then you're probably dealing with unsupported skills.
