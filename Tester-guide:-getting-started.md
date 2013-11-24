@@ -15,6 +15,13 @@ The game website is only available to known IP addresses during the closed alpha
 1. E-mail Chaos (walrus-buttonmen@glassonion.org) with any IP address from which you'd like to test buttonmen.  If you don't know your IP, google "What's my IP?"
 2. Chaos will write back and let you know when you are all set to access the site.
 
+## Join the mailing list
+
+1. Go to https://www.keyfitz.org/mailman/listinfo/buttonmen-alpha and subscribe to the list
+2. Send mail to buttonmen-alpha@keyfitz.org to coordinate with other testers
+
+The list is for logistical discussion among testers.  Use github tickets to discuss bug and feature requests.
+
 ## Play the game
 
 1. Go to http://alpha.buttonweavers.com/ui/
