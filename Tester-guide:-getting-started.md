@@ -43,6 +43,8 @@ The list is for logistical discussion among testers.  Use github tickets to disc
     * create a new issue
     * add a title that is short, descriptive, and has a number of important keywords
     * add a description of the issue, how and when it occurs, possible workarounds, etc.
+    * tell us if you know how to replicate the issue
+    * if you have a bug, leave the game in the broken state, so that we can look more closely at it
     * add appropriate labels (mostly, this will be 'bug' or 'enhancement')
 
 The developer team will assign issues to specific developers and milestones, so you don't have to worry about these drop-downs.
