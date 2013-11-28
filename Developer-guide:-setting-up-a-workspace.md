@@ -5,10 +5,10 @@ You will need a way to make code changes locally and test them before submitting
 As of November 2013, we are using:
 * Github, for version-control of code and tickets: see [general workflow](https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-general-workflow), [James's git crib sheet](https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-james-git-crib-sheet), and [Chaos's git workflow](https://github.com/buttonmen-dev/buttonmen/wiki/Chaos%27s-git-workflow Chaos's git workflow) for git setup and workflow information.
 * Major types of deployments for testing:
-  * Vagrant using VirtualBox on your local machine: for lightweight "as you go" testing of changes - see below
+  * Vagrant using VirtualBox on your local Linux/Mac machine: for lightweight "as you go" testing of changes - see below. Note that we have tried to get this running on a Windows 7 machine, but the packages don't seem to load correctly (see issue #64).
   * PagodaBox: a PHP PaaS provider with a free tier, for sandbox sites you want to share with other people.  [Getting Started](https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-getting-started) has information about getting setup with PagodaBox, but we're mostly using it only for code compliance testing at this point --- if you try it out and can't easily get it working, don't sweat it.
   * Vagrant using AWS (Amazon Web Services): for public deployments, including the alpha site - see below
-  * Custom-setup AMP (Apache, MySQL, PHP) stack on your local machine: we hope that most developers can use Vagrant to get a consistent deployment environment, rather than starting from scratch.  Talk to Chaos if you're having trouble getting Vagrant working.  If you need to use a different tool for some reason, James has setup an AMP stack for buttonmen a couple of times and can offer advice.
+  * Custom-setup AMP (Apache, MySQL, PHP) stack on your local machine: we hope that most developers can use Vagrant to get a consistent deployment environment, rather than starting from scratch.  Talk to Chaos if you're having trouble getting Vagrant working.  If you need to use a different tool for some reason, James has setup an AMP stack for buttonmen a couple of times on Mac, Windows, and Android, and can offer advice.
 
 ## Vagrant: what, why, and how
 
