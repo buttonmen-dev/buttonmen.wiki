@@ -1,5 +1,6 @@
 # Guide for ButtonWeavers developers
 * [[How to get started|developer guide: getting started]]
+* [[How to set up a workspace|developer guide: setting up a workspace]]
 * [[Coding style|developer guide: coding style]]
 * [[General workflow|developer guide: general workflow]]
 * [[James' git crib sheet|developer guide: james git crib sheet]]
