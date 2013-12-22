@@ -32,7 +32,7 @@ asyncTest("test_Module.calculateWidget", function() {
     ok(item, "Should define an interesting widget element");
     start();
   });
-}
+});
 ```
 
 ## DOM inspection hints
