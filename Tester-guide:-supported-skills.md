@@ -6,6 +6,9 @@ For the most up-to-date list of skills supported, see the function skill_name_ab
 Currently, we support:
 
 * B : Berserk
+* c : Chance
+* f : Focus
+* k : Konstant
 * n : Null
 * p : Poison
 * q : Queer
