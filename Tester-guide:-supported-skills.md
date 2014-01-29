@@ -7,6 +7,7 @@ Currently, we support:
 
 * B : Berserk
 * c : Chance
+* D : Doppleganger
 * f : Focus
 * k : Konstant
 * n : Null
@@ -14,6 +15,7 @@ Currently, we support:
 * q : Queer
 * s : Shadow
 * z : Speed
+* d : Stealth
 * t : Trip
 * v : Value
 
