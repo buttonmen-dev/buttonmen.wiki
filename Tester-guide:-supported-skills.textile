@@ -5,14 +5,17 @@ For the most up-to-date list of skills supported, see the function skill_name_ab
 
 Currently, we support:
 
+* + : Auxiliary
 * B : Berserk
 * c : Chance
 * D : Doppleganger
 * f : Focus
 * k : Konstant
+* m : Morphing
 * n : Null
 * p : Poison
 * q : Queer
+* r : Reserve
 * s : Shadow
 * z : Speed
 * d : Stealth
