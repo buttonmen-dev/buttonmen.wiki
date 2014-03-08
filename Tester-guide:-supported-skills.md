@@ -31,7 +31,7 @@ As a hint, if you start up a game and your view of the game is showing die recip
 
 Skill explanations:
 
-* + : Auxiliary - These are optional extra dice. Before each game, both players decide whether or not to play with their Auxiliary Dice. Only if both players choose to have them will they be in play.
+* \+ : Auxiliary - These are optional extra dice. Before each game, both players decide whether or not to play with their Auxiliary Dice. Only if both players choose to have them will they be in play.
 
 * B : Berserk - These dice cannot participate in Skill Attacks; instead they can make Berserk Attacks. These work are exactly like Speed Attacks - one Berserk Die can capture any number of dice which add up exactly to its value. Once a Berserk Die performs a Berserk Attack, it is replaced with a non-berserk die with half the number of sides it previously had, rounding up.
 
