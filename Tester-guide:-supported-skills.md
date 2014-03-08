@@ -3,12 +3,12 @@
 For the most up-to-date list of skills supported, see the function skill_name_abbreviation_mapping():
 [Current version of BMSkill.php](https://github.com/buttonmen-dev/buttonmen/blob/master/src/engine/BMSkill.php)
 
-Currently, we support:
+Currently, we support these skills (see below for explanations):
 
 * + : Auxiliary
 * B : Berserk
 * c : Chance
-* D : Doppleganger
+* D : Doppelganger
 * f : Focus
 * k : Konstant
 * m : Morphing
@@ -27,3 +27,40 @@ Coming soon:
 * o : Option
 
 As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the button, then you're probably dealing with unsupported skills.
+
+
+Skill explanations:
+
+* + : Auxiliary - These are optional extra dice. Before each game, both players decide whether or not to play with their Auxiliary Dice. Only if both players choose to have them will they be in play.
+
+* B : Berserk - These dice cannot participate in Skill Attacks; instead they can make Berserk Attacks. These work are exactly like Speed Attacks - one Berserk Die can capture any number of dice which add up exactly to its value. Once a Berserk Die performs a Berserk Attack, it is replaced with a non-berserk die with half the number of sides it previously had, rounding up.
+
+* c : Chance - If you do not have the initiative at the start of a round you may re-roll one of your Chance Dice. If this results in you gaining the initiative, your opponent may re-roll one of their Chance Dice. This can continue with each player re-rolling Chance Dice, even re-rolling the same die, until one person fails to gain the initiative or lets their opponent go first. Re-rolling Chance Dice is not only a way to gain the initiative; it can also be useful in protecting your larger dice, or otherwise improving your starting roll. Unlike Focus Dice, Chance Dice can be immediately re-used in an attack even if you do gain the initiative with them.
+
+* D : Doppelganger - When a Doppelganger Die performs a Power Attack on another die, the Doppelganger Die becomes an exact copy of the die it captured. The newly copied die is then rerolled, and has all the abilities of the captured die. For instance, if a Doppelganger Die copies a Turbo Swing Die, then it may change its size as per the rules of Turbo Swing Dice. Usually a Doppelganger Die will lose its Doppelganger ability when it copies another die, unless that die is itself a Doppelganger Die.
+
+* f : Focus - If you do not have the initiative at the start of a round you may reduce the values showing on one or more of your Focus Dice. You may only do this if it results in your gaining the initiative. If your opponent has Focus Dice, they may now do the same, and each player may respond by turning down one or more Focus Dice until no further moves are legal, or until one player allows the other to take the first turn. 
+IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as part of your first attack. (The second player has no such restriction.)
+
+* k : Konstant - These dice do not reroll after an attack; they keep their current value. Konstant Dice can not Power Attack, and cannot perform a Skill Attack by themselves, but they can add OR subtract their value in a multi-dice Skill Attack.
+
+* m : Morphing - When a Morphing Die is used in any attack, it changes size, becoming the same size as the die that was captured. It is then re-rolled. Morphing Dice change size every time they capture another die. If a Morphing die is captured, its scoring value is based on its size at the time of capture, and likewise if it remains in a player's dice at the end of a round.
+
+* n : Null - When these dice participate in any attack, the dice that are captured are worth zero points. Null Dice themselves are worth zero points.
+
+* p : Poison - These dice are worth negative points. If you keep a Poison Die of your own at the end of a round, subtract its full value from your score. If you capture a Poison Die from someone else, subtract half its value from your score.
+
+* q : Queer - These dice behave like normal dice when they show an even number, and like Shadow Dice when they show an odd number. 
+
+* r : Reserve - These are extra dice which may be brought into play part way through a game. Each time you lose a round you may choose another of your Reserve Dice; it will then be in play for all future rounds.
+
+* s : Shadow - These dice are normal in all respects, except that they cannot make Power Attacks. Instead, they make inverted Power Attacks, called "Shadow Attacks." To make a Shadow Attack, Use one of your Shadow Dice to capture one of your opponent's dice. The number showing on the die you capture must be greater than or equal to the number showing on your die, but within its range. For example, a shadow 10-sided die showing a 2 can capture a die showing any number from 2 to 10. 
+
+* z : Speed - These dice can also make Speed Attacks, which are the equivalent of inverted Skill Attacks. In a Speed Attack, one Speed Die can capture any number of dice which add up exactly to its value.
+
+* d : Stealth - These dice cannot perform any type of attack other than Multi-die Skill Attacks, meaning two or more dice participating in a Skill Attack. In addition, Stealth Dice cannot be taken by any other attack other than a Multi-die Skill Attack.
+
+* t : Trip - These dice can also make Trip Attacks. To make a Trip Attack, choose any one opposing die as the Target. Roll both the Trip Die and the Target, then compare the numbers they show. If the Trip Die now shows an equal or greater number than the Target, the Target is captured. Otherwise, the attack merely has the effect of re-rolling both dice. A Trip Attack is illegal if it has no chance of capturing (this is possible in the case of a Trip-1 attacking a Twin Die). 
+IMPORTANT: Trip Dice do not count for determining who goes first.
+
+* v : Value - These dice are not scored like normal dice. Instead, a Value Die is scored as if the number of sides it has is equal to the value that it is currently showing. If a Value Die is ever part of an attack, all dice that are captured become Value Dice (i.e. They are scored by the current value they are showing when they are captured, not by their size.)
