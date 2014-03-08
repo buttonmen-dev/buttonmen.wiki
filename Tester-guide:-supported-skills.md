@@ -5,7 +5,7 @@ For the most up-to-date list of skills supported, see the function skill_name_ab
 
 Currently, we support these skills (see below for explanations):
 
-* + : Auxiliary
+* \+ : Auxiliary
 * B : Berserk
 * c : Chance
 * D : Doppelganger
