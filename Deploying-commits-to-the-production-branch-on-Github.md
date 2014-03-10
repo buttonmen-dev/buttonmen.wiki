@@ -9,4 +9,4 @@
 
 ### To adopt only a specific commit from the dev branch to the production branch
 
-* git checkout upstream/production; git cherry-pick <SHA_of_commit>; git push upstream/production
+* git checkout upstream/production; git cherry-pick **COMMIT_SHA**; git push upstream/production
