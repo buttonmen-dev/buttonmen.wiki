@@ -51,11 +51,11 @@ If a die has both Chance and Konstant skills, it always retains its current valu
 * m : Morphing - When a Morphing Die is used in any attack, it changes size, becoming the same size as the die that was captured. It is then re-rolled. Morphing Dice change size every time they capture another die. If a Morphing die is captured, its scoring value is based on its size at the time of capture, and likewise if it remains in a player's dice at the end of a round.
 
 * n : Null - When these dice participate in any attack, the dice that are captured are worth zero points. Null Dice themselves are worth zero points.  
-Dice with both Null and Poison skills are null.  
-Dice with both Null and Value skills are null.
+Dice with both Null and Poison skills are Null.  
+Dice with both Null and Value skills are Null.
 
 * p : Poison - These dice are worth negative points. If you keep a Poison Die of your own at the end of a round, subtract its full value from your score. If you capture a Poison Die from someone else, subtract half its value from your score.  
-Dice with both Null and Poison skills are null.  
+Dice with both Null and Poison skills are Null.  
 Dice with both Poison and Value skills are Poison dice that score based on the negative of their current value rather than on their number of sides.
 
 * q : Queer - These dice behave like normal dice when they show an even number, and like Shadow Dice when they show an odd number.  
@@ -75,5 +75,5 @@ Dice with both Queer and Trip skills always determine their success or failure a
 Dice with both Shadow and Trip skills always determine their success or failure at Trip Attacking via a Power Attack.
 
 * v : Value - These dice are not scored like normal dice. Instead, a Value Die is scored as if the number of sides it has is equal to the value that it is currently showing. If a Value Die is ever part of an attack, all dice that are captured become Value Dice (i.e. They are scored by the current value they are showing when they are captured, not by their size.)  
-Dice with both Null and Value skills are null.  
+Dice with both Null and Value skills are Null.  
 Dice with both Poison and Value skills are Poison dice that score based on the negative of their current value rather than on their number of sides.
