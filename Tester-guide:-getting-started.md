@@ -8,13 +8,6 @@
 
 1. Go to <https://github.com/buttonmen-dev/buttonmen> and click the "Watch" button. This will keep you up to date with changes to the repository.
 
-## Tell us your IP address
-
-The game website is only available to known IP addresses during the closed alpha.  (We will open it up for the beta.)
-
-1. E-mail Chaos (walrus-buttonmen@glassonion.org) with any IP address from which you'd like to test buttonmen.  If you don't know your IP, google "What's my IP?"
-2. Chaos will write back and let you know when you are all set to access the site.
-
 ## Join the mailing list
 
 1. Go to https://www.keyfitz.org/mailman/listinfo/buttonmen-alpha and subscribe to the list
