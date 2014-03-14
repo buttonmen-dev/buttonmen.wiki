@@ -9,3 +9,4 @@
 * [[Creating branches on buttonmen-dev for collaborative work|developer guide: creating collaborative branches]]
 * [[Writing QUnit tests for JavaScript UI code|developer guide: writing qunit tests]]
 * [[Deploying commits to the production branch on Github]]
+* [[Deployment schedule for main site]]
