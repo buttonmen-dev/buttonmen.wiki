@@ -5,7 +5,6 @@ For the most up-to-date list of skills supported, see the function skill_name_ab
 
 Currently, we support these skills (see below for explanations):
 
-* / : Option
 * \+ : Auxiliary
 * B : Berserk
 * c : Chance
@@ -23,13 +22,13 @@ Currently, we support these skills (see below for explanations):
 * t : Trip
 * v : Value
 
+Coming soon:
+* / : Option
 
 As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the button, then you're probably dealing with unsupported skills. 
 
 
 Skill explanations:
-
-* / : Option - Option dice are a stricter form of Swing dice, with only two values to choose from. This choosing happens at the same times that a Swing die's value would be chosen. Option dice's allowable sizes are indicated by putting two numbers on either side of the slash. For example, a button whose dice are 4, 8, 12, 12, 6/20 may choose that last die's size to be either 6 or 20, but no other value. 
 
 * \+ : Auxiliary - These are optional extra dice. Before each game, both players decide whether or not to play with their Auxiliary Dice. Only if both players choose to have them will they be in play.
 
@@ -54,6 +53,8 @@ IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as p
 * n : Null - When these dice participate in any attack, the dice that are captured are worth zero points. Null Dice themselves are worth zero points.  
 --Dice with both Null and Poison skills are Null.  
 --Dice with both Null and Value skills are Null.
+
+* / : Option - Option dice are a stricter form of Swing dice, with only two values to choose from. This choosing happens at the same times that a Swing die's value would be chosen. Option dice's allowable sizes are indicated by putting two numbers on either side of the slash. For example, a button whose dice are 4, 8, 12, 12, 6/20 may choose that last die's size to be either 6 or 20, but no other value. 
 
 * p : Poison - These dice are worth negative points. If you keep a Poison Die of your own at the end of a round, subtract its full value from your score. If you capture a Poison Die from someone else, subtract half its value from your score.  
 --Dice with both Null and Poison skills are Null.  
