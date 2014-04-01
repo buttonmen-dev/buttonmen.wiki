@@ -49,7 +49,7 @@ IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as p
 * k : Konstant - These dice do not reroll after an attack; they keep their current value. Konstant Dice can not Power Attack, and cannot perform a Skill Attack by themselves, but they can add OR subtract their value in a multi-dice Skill Attack.  
 --Dice with both Chance and Konstant skills always retain their current value.
 
-* ? : Mood Swing - These are a subcategory of Swing dice, whose size changes randomly after each attack. At the very start of a round the player sets the initial size of Mood Swing dice, but when they are rerolled as a result of being in an attack, their size is reassigned randomly to any legal size for that Swing type.
+* ? : Mood Swing - These are a subcategory of Swing dice, whose size changes randomly when rerolled. At the very start of the game (and again after any round they lose, just as with normal Swing dice) the player sets the initial size of Mood Swing dice, but from then on whenever they are rolled their size is set randomly to any legal size for that Swing type.
 
 * m : Morphing - When a Morphing Die is used in any attack, it changes size, becoming the same size as the die that was captured. It is then re-rolled. Morphing Dice change size every time they capture another die. If a Morphing die is captured, its scoring value is based on its size at the time of capture, and likewise if it remains in a player's dice at the end of a round.
 
