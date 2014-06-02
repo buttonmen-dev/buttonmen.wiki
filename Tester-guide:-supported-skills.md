@@ -10,7 +10,6 @@ Currently, we support these skills (see below for explanations):
 * c : Chance
 * D : Doppelganger
 * f : Focus
-* g : Stinger
 * k : Konstant
 * m : Morphing
 * n : Null
@@ -20,6 +19,7 @@ Currently, we support these skills (see below for explanations):
 * s : Shadow
 * z : Speed
 * d : Stealth
+* g : Stinger
 * t : Trip
 * v : Value
 
@@ -45,9 +45,6 @@ Skill explanations:
 
 * f : Focus - If you do not have the initiative at the start of a round you may reduce the values showing on one or more of your Focus Dice. You may only do this if it results in your gaining the initiative. If your opponent has Focus Dice, they may now do the same, and each player may respond by turning down one or more Focus Dice until no further moves are legal, or until one player allows the other to take the first turn. IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as part of your first attack. (The second player has no such restriction.)  
 --Dice with both Chance and Focus skills may choose either skill to gain initiative.  
-
-* g : Stinger - When a Stinger Die participates in a Skill Attack, it can be used as any number between 1 and the value it shows. Thus, a normal die showing 4 and a Stinger Die showing 6 can make a Skill Attack on any die showing 5 through 10. Two Stinger Dice showing 10 can Skill Attack any die between 2 and 20. IMPORTANT: Stinger Dice do not count for determining who goes first.  
---Dice with both Shadow and Stinger skills can singly attack with any value from the min to the max of the die (making a shadow attack against a die whose value is greater than or equal to their own, or a skill attack against a die whose value is lower than or equal to their own).
 
 * k : Konstant - These dice do not reroll after an attack; they keep their current value. Konstant Dice can not Power Attack, and cannot perform a Skill Attack by themselves, but they can add OR subtract their value in a multi-dice Skill Attack.  
 --Dice with both Chance and Konstant skills always retain their current value.
@@ -79,6 +76,9 @@ Skill explanations:
 --Dice with both Berserk and Speed skills may choose to make either kind of attack.
 
 * d : Stealth - These dice cannot perform any type of attack other than Multi-die Skill Attacks, meaning two or more dice participating in a Skill Attack. In addition, Stealth Dice cannot be taken by any other attack other than a Multi-die Skill Attack.
+
+* g : Stinger - When a Stinger Die participates in a Skill Attack, it can be used as any number between 1 and the value it shows. Thus, a normal die showing 4 and a Stinger Die showing 6 can make a Skill Attack on any die showing 5 through 10. Two Stinger Dice showing 10 can Skill Attack any die between 2 and 20. IMPORTANT: Stinger Dice do not count for determining who goes first.  
+--Dice with both Shadow and Stinger skills can singly attack with any value from the min to the max of the die (making a shadow attack against a die whose value is greater than or equal to their own, or a skill attack against a die whose value is lower than or equal to their own).
 
 * t : Trip - These dice can also make Trip Attacks. To make a Trip Attack, choose any one opposing die as the Target. Roll both the Trip Die and the Target, then compare the numbers they show. If the Trip Die now shows an equal or greater number than the Target, the Target is captured. Otherwise, the attack merely has the effect of re-rolling both dice. A Trip Attack is illegal if it has no chance of capturing (this is possible in the case of a Trip-1 attacking a Twin Die). IMPORTANT: Trip Dice do not count for determining who goes first.  
 --Dice with both Queer and Trip skills always determine their success or failure at Trip Attacking via a Power Attack.  
