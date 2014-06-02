@@ -10,6 +10,7 @@ Currently, we support these skills (see below for explanations):
 * c : Chance
 * D : Doppelganger
 * f : Focus
+* g : Stinger
 * k : Konstant
 * m : Morphing
 * n : Null
@@ -42,9 +43,11 @@ Skill explanations:
 
 * D : Doppelganger - When a Doppelganger Die performs a Power Attack on another die, the Doppelganger Die becomes an exact copy of the die it captured. The newly copied die is then rerolled, and has all the abilities of the captured die. For instance, if a Doppelganger Die copies a Turbo Swing Die, then it may change its size as per the rules of Turbo Swing Dice. Usually a Doppelganger Die will lose its Doppelganger ability when it copies another die, unless that die is itself a Doppelganger Die.
 
-* f : Focus - If you do not have the initiative at the start of a round you may reduce the values showing on one or more of your Focus Dice. You may only do this if it results in your gaining the initiative. If your opponent has Focus Dice, they may now do the same, and each player may respond by turning down one or more Focus Dice until no further moves are legal, or until one player allows the other to take the first turn. 
-IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as part of your first attack. (The second player has no such restriction.)  
+* f : Focus - If you do not have the initiative at the start of a round you may reduce the values showing on one or more of your Focus Dice. You may only do this if it results in your gaining the initiative. If your opponent has Focus Dice, they may now do the same, and each player may respond by turning down one or more Focus Dice until no further moves are legal, or until one player allows the other to take the first turn. IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as part of your first attack. (The second player has no such restriction.)  
 --Dice with both Chance and Focus skills may choose either skill to gain initiative.  
+
+* g : Stinger - When a Stinger Die participates in a Skill Attack, it can be used as any number between 1 and the value it shows. Thus, a normal die showing 4 and a Stinger Die showing 6 can make a Skill Attack on any die showing 5 through 10. Two Stinger Dice showing 10 can Skill Attack any die between 2 and 20. IMPORTANT: Stinger Dice do not count for determining who goes first.  
+--Dice with both Shadow and Stinger skills can singly attack with any value from the min to the max of the die (making a shadow attack against a die whose value is greater than or equal to their own, or a skill attack against a die whose value is lower than or equal to their own).
 
 * k : Konstant - These dice do not reroll after an attack; they keep their current value. Konstant Dice can not Power Attack, and cannot perform a Skill Attack by themselves, but they can add OR subtract their value in a multi-dice Skill Attack.  
 --Dice with both Chance and Konstant skills always retain their current value.
@@ -53,7 +56,7 @@ IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as p
 
 * m : Morphing - When a Morphing Die is used in any attack, it changes size, becoming the same size as the die that was captured. It is then re-rolled. Morphing Dice change size every time they capture another die. If a Morphing die is captured, its scoring value is based on its size at the time of capture, and likewise if it remains in a player's dice at the end of a round.
 
-* n : Null - When these dice participate in any attack, the dice that are captured are worth zero points. Null Dice themselves are worth zero points.  
+* n : Null - When a Null Die participates in any attack, the dice that are captured are worth zero points. Null Dice themselves are worth zero points.  
 --Dice with both Null and Poison skills are Null.  
 --Dice with both Null and Value skills are Null.
 
@@ -69,10 +72,11 @@ IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as p
 * r : Reserve - These are extra dice which may be brought into play part way through a game. Each time you lose a round you may choose another of your Reserve Dice; it will then be in play for all future rounds.
 
 * s : Shadow - These dice are normal in all respects, except that they cannot make Power Attacks. Instead, they make inverted Power Attacks, called "Shadow Attacks." To make a Shadow Attack, Use one of your Shadow Dice to capture one of your opponent's dice. The number showing on the die you capture must be greater than or equal to the number showing on your die, but within its range. For example, a shadow 10-sided die showing a 2 can capture a die showing any number from 2 to 10.  
+--Dice with both Shadow and Stinger skills can singly attack with any value from the min to the max of the die (making a shadow attack against a die whose value is greater than or equal to their own, or a skill attack against a die whose value is lower than or equal to their own).
 --Dice with both Shadow and Trip skills always determine their success or failure at Trip Attacking via a Power Attack.
 
 * z : Speed - These dice can also make Speed Attacks, which are the equivalent of inverted Skill Attacks. In a Speed Attack, one Speed Die can capture any number of dice which add up exactly to its value.  
---Dice with both Berzerk and Speed skills may choose to make either kind of attack.
+--Dice with both Berserk and Speed skills may choose to make either kind of attack.
 
 * d : Stealth - These dice cannot perform any type of attack other than Multi-die Skill Attacks, meaning two or more dice participating in a Skill Attack. In addition, Stealth Dice cannot be taken by any other attack other than a Multi-die Skill Attack.
 
