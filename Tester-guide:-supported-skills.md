@@ -11,8 +11,11 @@ Currently, we support these skills (see below for explanations):
 * D : Doppelganger
 * f : Focus
 * k : Konstant
+* & : Mad Swing
+* ? : Mood Swing
 * m : Morphing
 * n : Null
+* / : Option
 * p : Poison
 * q : Queer
 * r : Reserve
@@ -23,9 +26,6 @@ Currently, we support these skills (see below for explanations):
 * t : Trip
 * v : Value
 
-Coming soon:
-* ? : Mood Swing
-* / : Option
 
 As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the button, then you're probably dealing with unsupported skills. 
 
