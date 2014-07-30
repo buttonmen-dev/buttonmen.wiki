@@ -9,9 +9,11 @@ Currently, we support these skills (see below for explanations):
 * B : Berserk
 * c : Chance
 * D : Doppelganger
+* F : Fire
 * f : Focus
 * k : Konstant
 * & : Mad Swing
+* M : Maximum
 * ? : Mood Swing
 * m : Morphing
 * n : Null
@@ -28,8 +30,7 @@ Currently, we support these skills (see below for explanations):
 
 Coming soon:
 * b : Boom
-* F : Fire
-* M : Maximum
+* o : Ornery
 
 As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the button, then you're probably dealing with unsupported skills. 
 
@@ -47,6 +48,8 @@ Skill explanations:
 
 * D : Doppelganger - When a Doppelganger Die performs a Power Attack on another die, the Doppelganger Die becomes an exact copy of the die it captured. The newly copied die is then rerolled, and has all the abilities of the captured die. For instance, if a Doppelganger Die copies a Turbo Swing Die, then it may change its size as per the rules of Turbo Swing Dice. Usually a Doppelganger Die will lose its Doppelganger ability when it copies another die, unless that die is itself a Doppelganger Die.
 
+* F : Fire - Fire Dice cannot make Power Attacks. Instead, they can assist other Dice in making Skill and Power Attacks. Before making a Skill or Power Attack, you may increase the value showing on any of the attacking dice, and decrease the values showing on one or more of your Fire Dice by the same amount. For example, if you wish to increase the value of an attacking die by 5 points, you can take 5 points away from one or more of your Fire Dice. Turn the Fire Dice to show the adjusted values, and then make the attack as normal. Dice can never be increased or decreased outside their normal range, i.e., a 10-sided die can never show a number lower than 1 or higher than 10. Also, Fire Dice cannot assist other dice in making attacks other than normal Skill and Power Attacks.
+
 * f : Focus - If you do not have the initiative at the start of a round you may reduce the values showing on one or more of your Focus Dice. You may only do this if it results in your gaining the initiative. If your opponent has Focus Dice, they may now do the same, and each player may respond by turning down one or more Focus Dice until no further moves are legal, or until one player allows the other to take the first turn. IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as part of your first attack. (The second player has no such restriction.)  
 --Dice with both Chance and Focus skills may choose either skill to gain initiative.  
 
@@ -54,6 +57,8 @@ Skill explanations:
 --Dice with both Chance and Konstant skills always retain their current value.
 
 * & : Mad Swing - These are a subcategory of Swing dice, whose size changes randomly when rerolled. At the very start of the game (and again after any round they lose, just as with normal Swing dice) the player sets the initial size of Mad Swing dice, but from then on whenever they are rolled their size is set randomly to any even-numbered legal size for that Swing type. The initial size of a Mad Swing die may be set to an odd number.
+
+* M : Maximum - Maximum dice always roll their maximum value.
 
 * ? : Mood Swing - These are a subcategory of Swing dice, whose size changes randomly when rerolled. At the very start of the game (and again after any round they lose, just as with normal Swing dice) the player sets the initial size of Mood Swing dice, but from then on whenever they are rolled their size is set randomly to that of a "real-world" die (i.e. 1,2,4,6,8,10,12,20, or 30 sides) within the range allowable for that Swing type.
 
