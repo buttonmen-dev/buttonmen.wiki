@@ -5,7 +5,7 @@ We are provisionally planning to use this repo and <http://pagodabox.com> for te
 ## Get some accounts
 
 1. Sign up for a github account at: <https://github.com/signup>
-2. Sign up for a Pagoda Box account at: <https://dashboard.pagodabox.com/account/register>.  (Note: _don't_ choose "Login with GitHub" --- it doesn't do what you want.  While we haven't tried it, we suspect that the other external service logins won't work any better.  Create a brand new account at Pagoda Box itself.)
+2. Sign up for a Pagoda Box account at: <https://dashboard.pagodabox.com/account/register>.  (Note: _don't_ choose "Login with GitHub" --- it doesn't do what you want.  While we haven't tried it, we suspect that the other external service logins won't work any better.  Create a brand new account at Pagoda Box itself.) --- _N.B. As of July 2014, we are no longer using Pagoda for Button Men testing, so there's no need to get a Pagoda account.  Ignore all Pagoda-related instructions on this page._
 
 ## Fork a repository
 
