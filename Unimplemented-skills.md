@@ -9,6 +9,7 @@ These skills existed on the old site (buttonmen.dhs.org), but are not implemente
   * unique (u) - not sure (it's become a button skill on the new site, so it's hard to count)
   * rage (G) - 28 buttons from old site
   * time and space (^) - 44 buttons from old site
+  * plasma ({}) - 11 buttons from old site
 * button skills:
   * socrates
   * Japanese Beetle
