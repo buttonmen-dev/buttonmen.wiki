@@ -249,6 +249,9 @@ DocumentRoot "C:\Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\src"
 <Directory "C:\Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\src">
 ```
 
+To allow QUnit tests to run later, you will also need the following line somewhere in the httpd.conf file:
+Alias /test-ui "Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\test\src\ui"
+
 Once you make those changes, save and close httpd.conf. You should be done with that file.
 
 **Fixing Yellow Status Icon: Part II**
