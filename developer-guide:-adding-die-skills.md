@@ -10,6 +10,7 @@
 * Add descriptions of skill interactions to BMSkill*->get_interaction_descriptions()
 * If the skill affects win determination, then specify this in BMSkill*->prevents_win_determination()
 * If there are incompatible attack types, then specify these in BMSkill*->incompatible_attack_types()
+* If the skill affects logging, then add appropriate logging logic to BMGame
 * If there is complicated logic, add unit tests to BMGameTest
 * If there is logic that requires a UI component, or causes information to be stored in the database, add the appropriate logic to BMInterface, and unit tests to BMInterfaceTest
 * Test behaviour via vagrant or AMP stack
