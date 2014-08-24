@@ -337,7 +337,7 @@ After closing the New Project window you will see your new project, buttonmen, l
 
 Select Run Configuration in the Categories list (second from top):  Run As: Local Web Site (running on local web server).  Project URL: http://localhost (or http://localhost:8178 if you had to change ports).  Browse to buttonmen\src\ui\index.html (another relative path). 
 
-Expand Testing in the Categories list to access PHPUnit.  Check both boxes that start: Use Bootstrap.  In the Bootstrap textbox either enter the full path or browse to buttonmen\src\lib\bootstrap.php.  
+Expand Testing in the Categories list to access PHPUnit.  Check both boxes that start: Use Bootstrap.  In the Bootstrap textbox either enter the full path or browse to buttonmen\deploy\amp\phpunit_bootstrap.php.  
 
 This should complete the NetBeans setup, but you'll be using it to do PHP unit testing and to run ButtonMen, so you can keep it open.  
 
@@ -367,4 +367,3 @@ The only reason I had you check root last was because once that's working you ar
 To create the database you need to execute the nine of the SQL scripts in the deploy/database directory.  There are four scripts each for button, game, and player.  The schema scripts need to be run first. You then need to run the views and data scripts, but do not run initialize.  
 
 From the menu bar, choose Tools > Execute SQL Script (or hit Ctrl-Shift-Q).  In the window that opens up browse to buttonmen/deploy/database/schema.button.sql and click [Execute]. Do the same for the other two schema scripts, then the six data and views scripts.  You can now close the execute window.   
-
