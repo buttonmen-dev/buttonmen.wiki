@@ -364,13 +364,13 @@ The same thing goes for root, except that you shouldn't try to recreate the acco
 
 The only reason I had you check root last was because once that's working you are going to Connect rather than just test the connection.  So, click [Connect].
 
-To create the database you need to execute some of the SQL scripts in the deploy/database directory.  ~~There are four scripts each for button, game, and player.  The schema scripts need to be run first. You then need to run the views and data scripts, but do not run initialize.  ~~
-Run the schema files in this order:
+To create the database you need to execute some of the SQL scripts in the deploy/database directory.  
+There are four sets of scripts: data, initialize, view, and schema.  The schema scripts need to be run first, in the following order:
 config
 button
 player
 game
 forum
-Then run the data.* and view.* in any order you wish
+You then need to run the views and data scripts in any order you wish. Do not run the initialize scripts.
 
 From the menu bar, choose Tools > Execute SQL Script (or hit Ctrl-Shift-Q).  In the window that opens up browse to buttonmen/deploy/database/schema.button.sql and click [Execute]. Do the same for the other two schema scripts, then the six data and views scripts.  You can now close the execute window.   
