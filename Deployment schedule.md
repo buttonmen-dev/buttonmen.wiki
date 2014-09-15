@@ -5,7 +5,7 @@ The rest of this page describes the deployment and merge schedule.
 # What's happening now?
 
 * As of 2014-09-04, we are in a development phase, and any approved code can be merged to master.
-* On 2014-09-15, new code will be deployed to dev.
+* On 2014-09-19, new code will be deployed to dev.
 
 # Overall schedule
 
@@ -61,3 +61,4 @@ The overall idea in words: on day 02 of each month, we push new code to prod.  A
 
 * 2014-09-02: code pushed to prod
 * 2014-09-04: moved to dev footing --- all merges allowed
+* 2014-09-15: code pushed to dev
