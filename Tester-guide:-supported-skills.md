@@ -62,6 +62,8 @@ Skill explanations:
 
 * M : Maximum - Maximum dice always roll their maximum value.
 
+* H : Mighty - When a Mighty Die rerolls for any reason, it becomes larger. A 1 sided die grows to a 2 sided die, then up to a 4, 6, 8, 10, 12, 16, 20, and finally a 30 sided die.
+
 * ? : Mood Swing - These are a subcategory of Swing dice, whose size changes randomly when rerolled. At the very start of the game (and again after any round they lose, just as with normal Swing dice) the player sets the initial size of Mood Swing dice, but from then on whenever they are rolled their size is set randomly to that of a "real-world" die (i.e. 1,2,4,6,8,10,12,20, or 30 sides) within the range allowable for that Swing type.
 
 * m : Morphing - When a Morphing Die is used in any attack, it changes size, becoming the same size as the die that was captured. It is then re-rolled. Morphing Dice change size every time they capture another die. If a Morphing die is captured, its scoring value is based on its size at the time of capture, and likewise if it remains in a player's dice at the end of a round.
@@ -103,3 +105,5 @@ Skill explanations:
 * v : Value - These dice are not scored like normal dice. Instead, a Value Die is scored as if the number of sides it has is equal to the value that it is currently showing. If a Value Die is ever part of an attack, all dice that are captured become Value Dice (i.e. They are scored by the current value they are showing when they are captured, not by their size.)  
     - Dice with both Null and Value skills are Null.  
     - Dice with both Poison and Value skills are Poison dice that score based on the negative of their current value rather than on their number of sides.
+
+* h : Weak - When a Weak Die rerolls for any reason, it becomes smaller. A 31+ sided die shrinks to a 30 sided die, then down to a 20, 16, 12, 10, 8, 6, 4, 2, and finally a 1 sided die.
