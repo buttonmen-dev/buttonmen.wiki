@@ -21,9 +21,9 @@ Currently, we support these skills (see below for explanations, ordered alphabet
 * q : Queer
 * r : Reserve
 * s : Shadow
-* z : Speed
 * t : Trip
 * v : Value
+* z : Speed
 * \+ : Auxiliary
 * & : Mad Swing
 * ? : Mood Swing
