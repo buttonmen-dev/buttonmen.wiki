@@ -62,7 +62,9 @@ Skill explanations:
 
 * M : Maximum - Maximum dice always roll their maximum value.
 
-* H : Mighty - When a Mighty Die rerolls for any reason, it becomes larger. A 1 sided die grows to a 2 sided die, then up to a 4, 6, 8, 10, 12, 16, 20, and finally a 30 sided die.
+* H : Mighty - When a Mighty Die rerolls for any reason, it first grows from its current size to the next larger size in the list of "standard" die sizes (1,2,4,6,8,10,12,16,20,30). 
+    - Dice with both Fire and Mighty skills do not grow when firing, only when actually rolling.
+    - Dice with both Berserk and Mighty skills will first halve in size, and then grow.
 
 * ? : Mood Swing - These are a subcategory of Swing dice, whose size changes randomly when rerolled. At the very start of the game (and again after any round they lose, just as with normal Swing dice) the player sets the initial size of Mood Swing dice, but from then on whenever they are rolled their size is set randomly to that of a "real-world" die (i.e. 1,2,4,6,8,10,12,20, or 30 sides) within the range allowable for that Swing type.
 
@@ -106,4 +108,6 @@ Skill explanations:
     - Dice with both Null and Value skills are Null.  
     - Dice with both Poison and Value skills are Poison dice that score based on the negative of their current value rather than on their number of sides.
 
-* h : Weak - When a Weak Die rerolls for any reason, it becomes smaller. A 31+ sided die shrinks to a 30 sided die, then down to a 20, 16, 12, 10, 8, 6, 4, 2, and finally a 1 sided die.
+* h : Weak - When a Weak Die rerolls for any reason, it first shrinks from its current size to the next smaller size in the list of "standard" die sizes (1,2,4,6,8,10,12,16,20,30). 
+    - Dice with both Fire and Weak skills do not shrink when firing, only when actually rolling.
+    - Dice with both Berserk and Weak skills will first halve in size, and then shrink.
