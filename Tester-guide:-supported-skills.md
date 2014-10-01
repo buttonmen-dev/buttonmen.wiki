@@ -3,31 +3,31 @@
 For the most up-to-date list of skills supported, see the function skill_name_abbreviation_mapping():
 [Current version of BMSkill.php](https://github.com/buttonmen-dev/buttonmen/blob/master/src/engine/BMSkill.php)
 
-Currently, we support these skills (see below for explanations):
+Currently, we support these skills (see below for explanations, ordered alphabetically by skill name):
 
-* \+ : Auxiliary
 * B : Berserk
 * c : Chance
 * D : Doppelganger
+* d : Stealth
 * F : Fire
 * f : Focus
+* g : Stinger
 * k : Konstant
-* & : Mad Swing
 * M : Maximum
-* ? : Mood Swing
 * m : Morphing
 * n : Null
-* / : Option
 * o : Ornery
 * p : Poison
 * q : Queer
 * r : Reserve
 * s : Shadow
 * z : Speed
-* d : Stealth
-* g : Stinger
 * t : Trip
 * v : Value
+* \+ : Auxiliary
+* & : Mad Swing
+* ? : Mood Swing
+* / : Option
 
 Coming soon:
 * b : Boom
