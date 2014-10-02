@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2014-09-27, we are in a bugfix-only merge freeze, in preparation to push code to prod
-* On 2014-10-02, new code will be deployed to prod.
+* As of 2014-10-02, we are in a bugfix-only merge freeze, to assess whether the push to prod was successful.
+* On 2014-10-05, we'll make a decision about whether to end the merge freeze and move to a dev footing.
 
 # Overall schedule
 
@@ -64,3 +64,4 @@ The overall idea in words: on day 02 of each month, we push new code to prod.  A
 * 2014-09-15: code pushed to dev
 * 2014-09-19: no new code in master since last push
 * 2014-09-27: code pushed to dev --- moved to merge-freeze footing
+* 2014-10-02: code pushed to prod
