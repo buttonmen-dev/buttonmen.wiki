@@ -1,7 +1,7 @@
 # Adding a new die skill
 
 * Add skill abbreviation to BMSkill->skill_name_abbreviation_mapping()
-* Define the execution order of skill relative to other skills in BMSkill->skill_order_array()
+* Define the execution order of skill relative to other skills in BMSkill->skill_order_array(), update notes/updates/List_of_die_hooks_and_skills.txt, and add unit tests to BMSkillTest.php if necessary. 
 * Create new engine file BMSkill*, and create a new class extending BMSkill (or another BMSkill* class)
 * Create new test file BMSkill*Test
 * Work out where the skill will be hooked in BMGame. If there is no code there yet to handle die hooks, add it. Add all these hooks to $BMSkill*->hooked_methods
