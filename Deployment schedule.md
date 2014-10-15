@@ -5,7 +5,7 @@ The rest of this page describes the deployment and merge schedule.
 # What's happening now?
 
 * As of 2014-10-04, we are on a dev footing --- any pulls can be merged
-* On 2014-10-15, new code will next be pushed to dev
+* On 2014-10-19, new code will next be pushed to dev
 
 # Overall schedule
 
@@ -66,3 +66,4 @@ The overall idea in words: on day 02 of each month, we push new code to prod.  A
 * 2014-09-27: code pushed to dev --- moved to merge-freeze footing
 * 2014-10-02: code pushed to prod
 * 2014-10-04: moved to dev footing --- all merges allowed
+* 2014-10-15: code pushed to dev
