@@ -28,6 +28,7 @@ Currently, we support these skills (see below for explanations, ordered alphabet
 * & : Mad Swing
 * ? : Mood Swing
 * / : Option
+* % : Radioactive
 
 Coming soon:
 * b : Boom
@@ -89,6 +90,8 @@ Skill explanations:
 
 * q : Queer - These dice behave like normal dice when they show an even number, and like Shadow Dice when they show an odd number.  
     - Dice with both Queer and Trip skills always determine their success or failure at Trip Attacking via a Power Attack.
+
+* % : Radioactive - These dice split, or "decay", when attacking another single die. A radioactive die will then decay into two as-close-to-equal-sized-as-possible dice that add up to its original size. If a radioactive die is attacked by a single die, then the die that attacked it decays in the same way. Note, this is a change from previous behavior of splitting on any attack. All dice that decay lose the following skills: Radioactive (%), Turbo Swing(!), Mood Swing(?), [and, not yet implemented: Jolt(J), and Time and Space(^)].  For example, a sX! (Shadow Turbo X Swing) with 15 sides that shadow attacked a radioactive die would decay into a s7 and a s8 sided die losing the turbo skill. A %p(7,13) on a power attack would decay into a p(3,6) and a p(4,7) losing the radioactive skill.
 
 * r : Reserve - These are extra dice which may be brought into play part way through a game. Each time you lose a round you may choose another of your Reserve Dice; it will then be in play for all future rounds.
 
