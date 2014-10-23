@@ -50,6 +50,14 @@ A NineCard die (a deck of cards with nine cards numbered one through four, with 
 
 The point value of a normal die is its average showing-value, times two, minus one, so I've used that to come up with point values for these other hypothetical weird dice, but there's nothing magical about it, and dice can in general have an arbitrary point value if we want that for some reason.
 
+A zero-sided die:
+
+* description: Zero-sided die
+* skills: None
+* point-value: 0
+* showing-value: 0
+* rolls: 0
+
 Note that the point-values and showing-values don't necessarily have to be integers. You can also represent non-integer numbers of sides by creating a list with repeated elements, e.g. if you wanted a 3.5-sided die that had a 1/3.5 chance of rolling a 1, a 1/3.5 chance of rolling a 2, a 1/3.5 chance of rolling a 3, and a .5/3.5 chance of rolling a 3.5, that would just be
 
 * description: Three-and-a-half sided die
