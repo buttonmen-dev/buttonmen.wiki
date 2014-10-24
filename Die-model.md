@@ -68,7 +68,7 @@ An alternative interpretation of what a "zero-sided die" should mean:
 * showing-value: Undefined
 * rolls: Undefined
 
-This is a die that always shows "Undefined", a special value that is inferior to all other values for all purposes (is worse than any other value for initiative calculation, isn't higher than any other value (so no Power Attack), isn't lower than any other value (so no Shadow Attack), can't be added to integer values (so no Skill Attack), etc).
+This is a die that always shows "Undefined", a special value that isn't a number, and is thus inferior to all other values for all purposes. It's not lower than any other value (so it doesn't help with initiative, and can't be targeted by a Power Attack), it's not higher than any other value (so it can't be used to make a Power Attack, or be the target of a Shadow Attack), you can't add another value to it (so it can't be used in a Skill Attack), no other value is equal to it (so it can't be the target of a Skill Attack), etc.
 
 Note that the point-values and showing-values don't necessarily have to be integers. You can also represent non-integer numbers of sides by creating a list with repeated elements, e.g. if you wanted a 3.5-sided die that had a 1/3.5 chance of rolling a 1, a 1/3.5 chance of rolling a 2, a 1/3.5 chance of rolling a 3, and a .5/3.5 chance of rolling a 3.5, that would just be
 
