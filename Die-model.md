@@ -58,6 +58,18 @@ A zero-sided die:
 * showing-value: 0
 * rolls: 0
 
+This is a die that's always showing zero, and isn't worth any points.
+
+An alternative interpretation of what a "zero-sided die" should mean:
+
+* description: Zero-sided die ("Undefined" variant)
+* skills: None
+* point-value: 0
+* showing-value: Undefined
+* rolls: Undefined
+
+This is a die that always shows "Undefined", a special value that is inferior to all other values for all purposes (is worse than any other value for initiative calculation, isn't higher than any other value (so no Power Attack), isn't lower than any other value (so no Shadow Attack), can't be added to integer values (so no Skill Attack), etc).
+
 Note that the point-values and showing-values don't necessarily have to be integers. You can also represent non-integer numbers of sides by creating a list with repeated elements, e.g. if you wanted a 3.5-sided die that had a 1/3.5 chance of rolling a 1, a 1/3.5 chance of rolling a 2, a 1/3.5 chance of rolling a 3, and a .5/3.5 chance of rolling a 3.5, that would just be
 
 * description: Three-and-a-half sided die
