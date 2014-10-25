@@ -19,3 +19,10 @@ src/api: the API
 src/ui/: the web UI static pages and JS
 tools/api-client/: alternative API clients we maintain
 ```
+
+## Where the code is run
+
+In principle, all you need to run the ButtonWeavers code is any sort of Apache, MySQL, PHP stack.  In practice:
+* The production and development webservers, www.buttonweavers.com and dev.buttonweavers.com, run on Ubuntu, and are managed remotely by vagrant using puppet recipes which live in the codebase under deploy/vagrant/
+* You can use the same recipes to run a test webserver using VirtualBox --- this setup is described in deploy/vagrant/, and works well on a Mac desktop, should work well on a Linux desktop, and does not work very well on a Windows desktop
+* Under Windows, you can setup an AMP stack for testing
