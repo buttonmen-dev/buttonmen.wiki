@@ -69,3 +69,4 @@ The overall idea in words: on day 02 of each month, we push new code to prod.  A
 * 2014-10-04: moved to dev footing --- all merges allowed
 * 2014-10-15: code pushed to dev
 * 2014-10-23: code pushed to dev --- moved to merge-freeze footing
+* 2014-10-25: code pushed to dev
