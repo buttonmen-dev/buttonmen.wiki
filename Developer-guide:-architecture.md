@@ -20,9 +20,15 @@ src/ui/: the web UI static pages and JS
 tools/api-client/: alternative API clients we maintain
 ```
 
-## Where the code is run
+## Development lifecycle
 
-In principle, all you need to run the ButtonWeavers code is any sort of Apache, MySQL, PHP stack.  In practice:
-* The production and development webservers, www.buttonweavers.com and dev.buttonweavers.com, run on Ubuntu, and are managed remotely by vagrant using puppet recipes which live in the codebase under deploy/vagrant/
-* You can use the same recipes to run a test webserver using VirtualBox --- this setup is described in deploy/vagrant/, and works well on a Mac desktop, should work well on a Linux desktop, and does not work very well on a Windows desktop
-* Under Windows, you can setup an AMP stack for testing
+The canonical home of the ButtonWeavers code is this github repo: https://github.com/buttonmen-dev/buttonmen/
+
+We never commit code to that repo directly.  Instead, we develop using branches in per-developer repository forked from the buttonmen-dev one.  https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-getting-started describes how to set this up.
+
+How code gets accepted into the buttonmen-dev repo:
+* Individual developers make code changes in branches associated with a given issue from [the buttonmen-dev issue tracker](https://github.com/buttonmen-dev/buttonmen/issues).  The branch naming convention is `<issue #>_<description>`, so we can associate changes with the issue they fix.
+* We use Jenkins, a continuous integration server, to run unit and regression tests on the PHP backend/API layer, the JavaScript UI, and the python API client.  Each developer gets an account on Jenkins, and a branch has to have a passing (green) run in Jenkins before it's eligible to be merged into buttonmen-dev.  Jenkins is at: http://jenkins.buttonweavers.com
+* Once a branch has a passing Jenkins run, the developer submits a pull request via the github UI.  Another dev will take a look at the request and iterate on architecture, syntax, and functionality.  When the request is approved, it will be merged into buttonmen-dev/master.
+
+After code is accepted into master, it is tested on dev.buttonweavers.com, both for bugs and for behavior that our dev testers consider incorrect or undesirable.  The code running on dev.buttonweavers.com is pushed to www.buttonweavers.com at the beginning of each month.  See the deployment schedule for details: https://github.com/buttonmen-dev/buttonmen/wiki/Deployment-schedule
