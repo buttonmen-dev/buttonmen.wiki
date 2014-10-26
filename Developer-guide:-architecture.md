@@ -24,7 +24,7 @@ tools/api-client/: alternative API clients we maintain
 
 The canonical home of the ButtonWeavers code is this github repo: https://github.com/buttonmen-dev/buttonmen/
 
-We never commit code to that repo directly.  Instead, we develop using branches in per-developer repository forked from the buttonmen-dev one.  https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-getting-started describes how to set this up.
+We never commit code to that repo directly.  Instead, we develop using branches in per-developer repos forked from the buttonmen-dev one.  https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-getting-started describes how to set this up.
 
 How code gets accepted into the buttonmen-dev repo:
 * Individual developers make code changes in branches associated with a given issue from [the buttonmen-dev issue tracker](https://github.com/buttonmen-dev/buttonmen/issues).  The branch naming convention is `<issue#>_<description>`, so we can associate changes with the issue they fix.
