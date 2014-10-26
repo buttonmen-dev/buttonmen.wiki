@@ -32,3 +32,7 @@ How code gets accepted into the buttonmen-dev repo:
 * Once a branch has a passing Jenkins run, the developer submits a pull request via the github UI.  Another dev will take a look at the request and iterate on architecture, syntax, and functionality.  When the request is approved, it will be merged into buttonmen-dev/master.
 
 After code is accepted into master, it is tested on dev.buttonweavers.com, both for bugs and for behavior that our dev testers consider incorrect or undesirable.  The code running on dev.buttonweavers.com is pushed to www.buttonweavers.com at the beginning of each month.  See the deployment schedule for details: https://github.com/buttonmen-dev/buttonmen/wiki/Deployment-schedule
+
+## Where to go next
+
+See https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-getting-started for information about how to get setup with github and Jenkins, and guidance about setting up a test environment to run the code.
