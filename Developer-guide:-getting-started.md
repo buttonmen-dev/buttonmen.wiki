@@ -8,6 +8,7 @@ See https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide:-architectur
 
 1. Sign up for a github account at: <https://github.com/signup>
 2. Sign up for a Jenkins account by either opening a ticket in [the BW issue tracker](https://github.com/buttonmen-dev/buttonmen/issues) or asking for one on IRC.
+3. Ask to be subscribed to the mailing list `buttonmen-committers@keyfitz.org`
 
 ## Fork a repository
 
