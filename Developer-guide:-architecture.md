@@ -33,6 +33,19 @@ How code gets accepted into the buttonmen-dev repo:
 
 After code is accepted into master, it is tested on dev.buttonweavers.com, both for bugs and for behavior that our dev testers consider incorrect or undesirable.  The code running on dev.buttonweavers.com is pushed to www.buttonweavers.com at the beginning of each month.  See the deployment schedule for details: https://github.com/buttonmen-dev/buttonmen/wiki/Deployment-schedule
 
+## Code testing
+
+The Jenkins host runs a number of unit tests which code should pass.  At a high level, these tests include:
+* Unit tests for each type of code:
+  * PHP backend/API unit tests, executed by phpunit (in `test/src/engine` and `test/src/api`)
+  * JavaScript UI unit tests, executed by QUnit (in `test/src/ui`)
+  * Python API client unit tests, executed by pyunittest (in `test/tools/api-client`)
+* Coding style and layout auditing (these are all configured in `deploy/jenkins`):
+  * PHP auditing for coding style (Checkstyle), code complexity (PMD), and duplicate code
+  * Javascript auditing for coding style (jshint)
+  * Small custom audit scripts to make sure the directory layout is reasonable, files have Unix line termination, etc
+* Reports on both PHP and JS code coverage (we don't currently fail builds because of these numbers, but we do keep an eye on them)
+
 ## Where to go next
 
 See https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-getting-started for information about how to get setup with github and Jenkins, and guidance about setting up a test environment to run the code.
