@@ -43,10 +43,10 @@ There is a lack of consensus about how to setup git repos.  See one of a couple 
 ## Setup a place to run the code
 
 In principle, all you need to run the ButtonWeavers code is any sort of Apache, MySQL, PHP stack.  In practice:
-* The production and development webservers, www.buttonweavers.com and dev.buttonweavers.com, run on Ubuntu, and are managed remotely by vagrant using puppet recipes which live in the codebase under deploy/vagrant/
+* The production and development webservers, http://www.buttonweavers.com and http://dev.buttonweavers.com, run on Ubuntu, and are managed remotely by vagrant using puppet recipes which live in the codebase under deploy/vagrant/
 * You can use the same recipes to run a test webserver using VirtualBox --- this setup is described in [deploy/vagrant/README](https://github.com/buttonmen-dev/buttonmen/blob/master/deploy/vagrant/README).  It works well on a Mac desktop, should work well on a Linux desktop, and is possible but difficult to setup under Windows
-* You can setup an AMP stack for testing --- this setup is described for Windows in [setting up a WAMP stack)[https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-setting-up-a-WAMP-stack], and a similar approach would work under Linux or Mac
+* You can setup an AMP stack for testing --- this setup is described for Windows in [setting up a WAMP stack](https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide%3A-setting-up-a-WAMP-stack), and a similar approach would work under Linux or Mac
 
 ## Talk to other devs
 
-We hang out on irc.freenode.net channel `#buttonmen`, and there is usually someone there.  If you're getting setup, that's a great place to come by and get debugging help or discuss ideas.
+We hang out on irc.freenode.net channel `#buttonmen`, and there is usually someone there.  If you're getting set up, that's a great place to come by and get debugging help or discuss ideas.
