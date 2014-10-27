@@ -1,5 +1,7 @@
 Here's a proposed die model; note that this has not been agreed upon, or implemented. I just like the idea of trying to define a die flexibly enough that we can implement most (if not all) of the non-standard things people think of (like dice that are decks of cards, dice that are unfairly weighted coins, etc).
 
+FIXME: This model doesn't handle the interaction of Mighty or Weak with Twin Dice, like they worked on the old site and the new site, in which each sub-die would grow or shrink independently; this model isn't really aware of the idea of "sub-dice".
+
 In Button Men, a die is an object with the following attributes:
 
 * description: A natural language description of the type of die this is
