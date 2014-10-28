@@ -46,12 +46,14 @@ Skill explanations:
     - Dice with both Berserk and Mighty skills will first halve in size, and then grow.
     - Dice with both Berserk and Speed skills may choose to make either kind of attack.
     - Dice with both Berserk and Weak skills will first halve in size, and then shrink.
+    - Dice with both Radioactive and Berserk skills making a berserk attack on a SINGLE die are first replaced with non-berserk dice with half their previous number of sides, rounding up, and then decay
 
 * c : Chance - If you do not have the initiative at the start of a round you may re-roll one of your Chance Dice. If this results in you gaining the initiative, your opponent may re-roll one of their Chance Dice. This can continue with each player re-rolling Chance Dice, even re-rolling the same die, until one person fails to gain the initiative or lets their opponent go first. Re-rolling Chance Dice is not only a way to gain the initiative; it can also be useful in protecting your larger dice, or otherwise improving your starting roll. Unlike Focus Dice, Chance Dice can be immediately re-used in an attack even if you do gain the initiative with them.  
     - Dice with both Chance and Focus skills may choose either skill to gain initiative.  
     - Dice with both Chance and Konstant skills always retain their current value.
 
 * D : Doppelganger - When a Doppelganger Die performs a Power Attack on another die, the Doppelganger Die becomes an exact copy of the die it captured. The newly copied die is then rerolled, and has all the abilities of the captured die. For instance, if a Doppelganger Die copies a Turbo Swing Die, then it may change its size as per the rules of Turbo Swing Dice. Usually a Doppelganger Die will lose its Doppelganger ability when it copies another die, unless that die is itself a Doppelganger Die.
+    - Dice with both Radioactive and Doppelganger first decay, then each of the "decay products" are replaced by exact copies of the die they captured
 
 * F : Fire - Fire Dice cannot make Power Attacks. Instead, they can assist other Dice in making Skill and Power Attacks. Before making a Skill or Power Attack, you may increase the value showing on any of the attacking dice, and decrease the values showing on one or more of your Fire Dice by the same amount. For example, if you wish to increase the value of an attacking die by 5 points, you can take 5 points away from one or more of your Fire Dice. Turn the Fire Dice to show the adjusted values, and then make the attack as normal. Dice can never be increased or decreased outside their normal range, i.e., a 10-sided die can never show a number lower than 1 or higher than 10. Also, Fire Dice cannot assist other dice in making attacks other than normal Skill and Power Attacks.
     - Dice with both Fire and Mighty skills do not grow when firing, only when actually rolling.
@@ -74,6 +76,7 @@ Skill explanations:
 * ? : Mood Swing - These are a subcategory of Swing dice, whose size changes randomly when rerolled. At the very start of the game (and again after any round they lose, just as with normal Swing dice) the player sets the initial size of Mood Swing dice, but from then on whenever they are rolled their size is set randomly to that of a "real-world" die (i.e. 1, 2, 4, 6, 8, 10, 12, 20, or 30 sides) within the range allowable for that Swing type.
 
 * m : Morphing - When a Morphing Die is used in any attack, it changes size, becoming the same size as the die that was captured. It is then re-rolled. Morphing Dice change size every time they capture another die. If a Morphing die is captured, its scoring value is based on its size at the time of capture, and likewise if it remains in a player's dice at the end of a round.
+    - Dice with both Radioactive and Morphing skills first morph into the size of the captured die, and then decay
 
 * n : Null - When a Null Die participates in any attack, the dice that are captured are worth zero points. Null Dice themselves are worth zero points.  
     - Dice with both Null and Poison skills are Null.  
@@ -92,10 +95,9 @@ Skill explanations:
     - Dice with both Queer and Trip skills always determine their success or failure at Trip Attacking via a Power Attack.
 
 * % : Radioactive - These dice split, or "decay", when attacking another single die. A radioactive die will then decay into two as-close-to-equal-sized-as-possible dice that add up to its original size. If a radioactive die is attacked by a single die, then the die that attacked it decays in the same way. Note, this is a change from previous behavior of splitting on any attack. All dice that decay lose the following skills: Radioactive (%), Turbo Swing(!), Mood Swing(?), [and, not yet implemented: Jolt(J), and Time and Space(^)].  For example, a sX! (Shadow Turbo X Swing) with 15 sides that shadow attacked a radioactive die would decay into a s7 and a s8 sided die losing the turbo skill. A %p(7,13) on a power attack would decay into a p(3,7) and a p(4,6) losing the radioactive skill.
-    - Dice with both Radioactive and Berserk skills making a berserk attack on a SINGLE die are first replaced with non-berserk dice with half their previous number of sides, rounding up, and then decay.
-    - Dice with both Radioactive and Morphing skills first morph into the size of the captured die, and then decay.
+    - Dice with both Radioactive and Berserk skills making a berserk attack on a SINGLE die are first replaced with non-berserk dice with half their previous number of sides, rounding up, and then decay
+    - Dice with both Radioactive and Morphing skills first morph into the size of the captured die, and then decay
     - Dice with both Radioactive and Doppelganger first decay, then each of the "decay products" are replaced by exact copies of the die they captured
-
 
 * r : Reserve - These are extra dice which may be brought into play part way through a game. Each time you lose a round you may choose another of your Reserve Dice; it will then be in play for all future rounds.
 
