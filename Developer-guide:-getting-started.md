@@ -38,7 +38,7 @@ There is a lack of consensus about how to setup git repos.  See one of a couple 
   * https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide:-general-workflow: a variety of git commands for various parts of the pull request lifecycle
   * https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide:-james-git-crib-sheet: James's git crib sheet
 * Documents that are written with the idea that you'll use a separate local directory for each branch.  This works well with a Vagrant/VirtualBox workflow, because you can keep multiple different versions of the site around at once:
-  * https://github.com/buttonmen-dev/buttonmen/wiki/Chaos%27s-git-workflow: Chaos's git workflow notes
+  * (Chaos's git workflow notes)[https://github.com/buttonmen-dev/buttonmen/wiki/Chaos%27s-git-workflow]
 
 ## Setup a place to run the code
 
