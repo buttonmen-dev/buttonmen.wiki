@@ -5,7 +5,7 @@ The rest of this page describes the deployment and merge schedule.
 # What's happening now?
 
 * As of 2014-11-02, we are in a pull freeze while the November push to prod is tested --- only bugfixes for prod bugs can be merged
-* New code will be pushed to prod as bugfixes become available
+* New code will be pushed to dev as bugfixes become available
 * On 2014-11-04, we will decide whether to lift the freeze
 
 # Overall schedule
