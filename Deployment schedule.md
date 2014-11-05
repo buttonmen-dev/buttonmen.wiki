@@ -4,9 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2014-11-02, we are in a pull freeze while the November push to prod is tested --- only bugfixes for prod bugs can be merged
-* New code will be pushed to dev as bugfixes become available
-* On 2014-11-04, we will decide whether to lift the freeze
+* As of 2014-11-04, we are in a development cycle --- any code can be merged to master
+* On 2014-11-15, code will next be pushed to dev
 
 # Overall schedule
 
@@ -73,3 +72,4 @@ The overall idea in words: on day 02 of each month, we push new code to prod.  A
 * 2014-10-28: code pushed to dev
 * 2014-10-29: code pushed to dev
 * 2014-11-02: code pushed to prod
+* 2014-11-04: moved to dev footing --- all merges allowed
