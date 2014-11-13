@@ -12,6 +12,8 @@ Currently, we support these skills (see below for explanations, ordered alphabet
 * F : Fire
 * f : Focus
 * g : Stinger
+* h : Weak
+* H : Mighty
 * k : Konstant
 * M : Maximum
 * m : Morphing
@@ -32,8 +34,8 @@ Currently, we support these skills (see below for explanations, ordered alphabet
 
 Coming soon:
 * b : Boom
-* H : Mighty
-* h : Weak
+* % : Radioactive
+
 
 As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the button, then you're probably dealing with unsupported skills. 
 
