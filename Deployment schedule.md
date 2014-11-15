@@ -18,48 +18,55 @@ The primary purpose of the dev site is to support that schedule.  During phase 1
 ## The monthly schedule, by day
 
 * days 02 - 03: initial push/test to prod:
-  * on day 02, push code to prod
-  * freeze on merging pulls for new functionality not yet on prod
-  * merge pulls with bugfixes for code currently on prod
-  * push bugfixes merges to dev aggressively, for testing
-* day 04 (optionally up to day 10): make a call about how the push went:
-  * based on outstanding bug reports from prod, schedule a second push to prod, sometime between the next day and a week out      
-  * continue freeze on merging pulls for new functionality not yet on prod
-  * continue to merge pulls with bugfixes for code currently on prod  
-  * continue to push bugfixes merges to dev aggressively, for testing 
-* days 04-11 (depending on decision above) - 14: new development      
-  * on day 05-11 (depending etc): push code to prod
-  * barring emergencies, we won't push to prod again until the next month
-  * freeze is lifted; anything can be merged
-  * focus will be on merging new code, not on pushing to dev
-* days 15 - 22: continue new development:
-  * on day 15, push new code to dev unless master is known to be seriously broken (dev-blocker tickets exist), in which case drop everything and fix those problems so we can push to dev
-  * freeze is still off; anything can be merged
-  * on day 19, push new code to dev again unless master is known to be seriously broken (dev-blocker tickets exist), in which case drop everything and fix those problems so we can push to dev
-  * other than those two pushes, focus on merging code, not on pushing to dev
+    * on day 02, push code to prod
+    * freeze on merging pulls for new functionality not yet on prod
+    * merge pulls with bugfixes for code currently on prod
+    * push bugfixes merges to dev aggressively, for testing
+* day 04: make a call about how the push went:
+    * based on outstanding bug reports from prod, choose one of:
+        1. The push went badly: schedule a second push to prod, sometime between the next day and a week out.  keep the merge freeze in place.
+        2. The push went well: end the merge freeze and move to a development footing
+* WHILE we're still responding to a bad prod push:
+    * continue freeze on merging pulls for new functionality not yet on prod
+    * continue to merge pulls with bugfixes for code currently on prod  
+    * continue to push bugfixes merges to dev aggressively, for testing 
+    * on the scheduled date for the prod fix:
+        * push code to prod
+        * schedule a date to make another call about whether things are now stable
+* days 04-N (depending on decision above) - 22: new development      
+    * barring emergencies, we won't push to prod again until the next month
+    * freeze is lifted; anything can be merged
+    * on each of days 7, 11, 15, 19:
+        * if master is known to be seriously broken (dev-blocker tickets exist), remind people to drop everything and fix those so we can push to dev
+        * otherwise, push any new code to dev
+    * other than the scheduled pushes, focus on merging code, not on pushing to dev
 * days 23 - 01 (of next month): prepare for push to prod next month:
-  * on day 23, push new code to dev again unless master is known to be seriously broken (dev-blocker tickets exist), in which case drop everything and fix those problems so we can push to dev
-  * freeze on merging pulls for new functionality not yet on dev
-  * merge pulls which fix/complete functionality currently on dev
-  * push fixes to dev aggressively, for testing
+    * on day 23:
+        * if master is known to be seriously broken (dev-blocker tickets exist), remind people to drop everything and fix those so we can push to dev
+        * otherwise, push any new code to dev
+    * freeze on merging pulls for new functionality not yet on dev
+    * merge pulls which fix/complete functionality currently on dev
+    * push fixes to dev aggressively, for testing
 
 ## The monthly schedule of when code is pushed to sites
 
 * prod site (www.buttonweavers.com):
-  * day 02: push major new code
-  * day 05-11 (depending): push bugfixes
+    * day 02: push major new code
+    * day 05-N (if needed): push bugfixes
 * dev site (dev.buttonweavers.com):
-  * days 02 - 04-11 (depending): push bugfixes, test heavily
-  * day 15: push new functionality, start testing it
-  * day 19: push more new functionality, keep testing it
-  * day 23: push last new functionality, keep testing it
-  * days 24-01: push bugfixes, test heavily
+    * days 02 - N (if needed): push prod bugfixes, test heavily
+    * day 07: push new functionality, test it
+    * day 11: push new functionality, test it
+    * day 15: push new functionality, test it
+    * day 19: push new functionality, test it
+    * day 23: push last new functionality, keep testing it
+    * days 24-01: push bugfixes, test heavily
 
 ## The monthly schedule of when new functionality can be merged
 
-* days 02 - 05-11 (depending): only merge bugfixes for code on prod
-* days 05-11 (depending) - 22: all merges allowed
-* days 23 - 01: only merge bugfixes/completions for code on dev
+* days 02 - 04-N (depending): only merge bugfixes for code on prod
+* days 05-N (depending) - 22: all merges allowed
+* days 23 - 01: only merge bugfixes/completions for code already on dev
 
 # Log of activity under this schedule
 
