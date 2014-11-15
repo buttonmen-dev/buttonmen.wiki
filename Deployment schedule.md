@@ -13,7 +13,7 @@ The overall idea in words: on day 02 of each month, we push new code to prod.  T
 
 We have limited time and only two sites, so the code is single-tracked except in case of emergencies --- the master, dev, prod branches of the code (the last two correspond to the dev and prod sites) sit in a line: what gets accepted to master gets pushed to dev, and what's in dev gets pushed to prod within a month.  So our model requires small changes that can be tested on dev for less than a month before going to prod.
 
-What the dev site is used for tracks that.  During phase 1 of the month, dev is kept in sync with prod except for critical bugfixes which will be pushed to prod immediately once they're tested.  Phase 2 of the month is the only time new code can be tested on dev, so we try to test as much new code as possible.  During phase 3, the dev branch has to become stable enough to become the prod branch, so new functionality is blocked and only bugfixes are allowed.
+The primary purpose of the dev site is to support that schedule.  During phase 1 of the month, dev is kept in sync with prod except for critical bugfixes which will be pushed to prod immediately once they're tested.  Phase 2 of the month is the only time new code can be tested on dev, so we try to test as much new code as possible.  During phase 3, the dev branch has to become stable enough to become the prod branch, so new functionality is blocked and only bugfixes are allowed.
 
 ## The monthly schedule, by day
 
