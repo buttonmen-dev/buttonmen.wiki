@@ -18,5 +18,5 @@
 * [[Creating branches on buttonmen-dev for collaborative work|developer guide: creating collaborative branches]]
 
 ## Deployment
+* [[Deployment schedule]]
 * [[Deploying commits to the production branch on Github]]
-* [[Deployment schedule for main site]]
