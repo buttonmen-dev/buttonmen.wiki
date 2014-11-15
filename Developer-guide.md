@@ -13,6 +13,7 @@
 
 ## Git and Github
 * [[General workflow|developer guide: general workflow]]
+* [[Pull request responses]]
 * [[James' git crib sheet|developer guide: james git crib sheet]]
 * [[Chaos's git/development workflow|Chaos's git workflow]]
 * [Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages)
