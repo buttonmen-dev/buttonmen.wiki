@@ -9,7 +9,7 @@ The rest of this page describes the deployment and merge schedule.
 
 # Overall schedule
 
-The overall idea in words: on day 02 of each month, we push new code to prod.  The remainder of the month is divided into three sections: (1) fixing bugs in what got pushed to prod; (2) approving new code and getting it onto dev; (3) preparing for the next push to prod.
+On day 02 of each month, we push new code to prod.  The remainder of the month is divided into three sections: (1) fixing bugs in what got pushed to prod; (2) approving new code and getting it onto dev; (3) preparing for the next push to prod.
 
 We have limited time and only two sites, so the code is single-tracked except in case of emergencies --- the master, dev, prod branches of the code (the last two correspond to the dev and prod sites) sit in a line: what gets accepted to master gets pushed to dev, and what's in dev gets pushed to prod within a month.  So our model requires small changes that can be tested on dev for less than a month before going to prod.
 
