@@ -4,8 +4,9 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2014-11-04, we are in a development cycle --- any code can be merged to master
-* On 2014-11-19, code will next be pushed to dev
+* As of 2014-11-23, new functionality is frozen in preparation for the December prod push
+* On 2014-12-02, code will next be pushed to prod
+* Fixes to existing functionality will be pushed to dev as needed
 
 # Overall schedule
 
@@ -86,3 +87,4 @@ The primary purpose of the dev site is to support that schedule.  During phase 1
 * 2014-11-04: moved to dev footing --- all merges allowed
 * 2014-11-15: code pushed to dev
 * 2014-11-19: code pushed to dev
+* 2014-11-23: code pushed to dev --- moved to merge-freeze footing
