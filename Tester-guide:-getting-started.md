@@ -23,7 +23,7 @@ The list is for logistical discussion among testers.  Use github tickets to disc
 4. Create one or more games ...
 5. Try to beat people up!
 
-If you play enough games in a month, you can join the [Bugfix Of The Month Club](https://www.keyfitz.org/mailman/private/buttonmen-testers/2014/000000.html), and get a voice in prioritizing your personal favorite bug.
+If you play enough games in a month, you can join the [Bugfix Of The Month Club](https://lists.keyfitz.org/mailman/private/buttonmen-testers/2014/000000.html), and get a voice in prioritizing your personal favorite bug.
 
 ## Report issues
 
