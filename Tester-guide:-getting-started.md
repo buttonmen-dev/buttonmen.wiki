@@ -10,7 +10,7 @@
 
 ## Join the mailing list
 
-1. Go to https://www.keyfitz.org/mailman/listinfo/buttonmen-testers and subscribe to the list
+1. Go to https://lists.keyfitz.org/mailman/listinfo/buttonmen-testers and subscribe to the list
 2. Send mail to buttonmen-testers@keyfitz.org to coordinate with other testers
 
 The list is for logistical discussion among testers.  Use github tickets to discuss bug and feature requests.
