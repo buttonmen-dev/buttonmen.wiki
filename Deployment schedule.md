@@ -70,7 +70,7 @@ The primary purpose of the dev site is to support that schedule.  During phase 1
 
 # Log of activity under this schedule
 
-Various tickets contain a full log of pushes to sites --- #217 (dev), #700 (prod), #1377 (jenkins) --- this is a log of pushes to prod and changes to the merge policy for new code, and does not contain code pushes to dev or jenkins:
+Various tickets contain a full log of pushes to sites --- [dev](https://github.com/buttonmen-dev/buttonmen/issues/217), [prod](https://github.com/buttonmen-dev/buttonmen/issues/700), [jenkins](https://github.com/buttonmen-dev/buttonmen/issues/1377) --- this is a log of pushes to prod and changes to the merge policy for new code, and does not contain code pushes to dev or jenkins:
 
 * 2014-09 release:
     * 2014-09-02: code pushed to prod
