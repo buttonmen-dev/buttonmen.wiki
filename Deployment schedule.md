@@ -70,27 +70,23 @@ The primary purpose of the dev site is to support that schedule.  During phase 1
 
 # Log of activity under this schedule
 
-* 2014-09-02: code pushed to prod
-* 2014-09-04: moved to dev footing --- all merges allowed
-* 2014-09-15: code pushed to dev
-* 2014-09-19: no new code in master since last push
-* 2014-09-27: code pushed to dev --- moved to merge-freeze footing
-* 2014-10-02: code pushed to prod
-* 2014-10-04: moved to dev footing --- all merges allowed
-* 2014-10-15: code pushed to dev
-* 2014-10-23: code pushed to dev --- moved to merge-freeze footing
-* 2014-10-25: code pushed to dev
-* 2014-10-28: code pushed to dev
-* 2014-10-29: code pushed to dev
-* 2014-11-02: code pushed to prod
-* 2014-11-04: moved to dev footing --- all merges allowed
-* 2014-11-15: code pushed to dev
-* 2014-11-19: code pushed to dev
-* 2014-11-23: code pushed to dev --- moved to merge-freeze footing
-* 2014-11-27: code pushed to dev
-* 2014-12-01: code pushed to dev --- prod push delayed to 2014-12-03
-* 2014-12-04: code pushed to dev --- prod push delayed to 2014-12-06
-* 2014-12-06: moved to dev footing --- prod push cancelled
-* 2014-12-07: code pushed to dev
-* 2014-12-24: code pushed to dev --- moved to merge-freeze footing
-* 2014-12-27: code pushed to dev
+Various tickets contain a full log of pushes to sites --- #217 (dev), #700 (prod), #1377 (jenkins) --- this is a log of pushes to prod and changes to the merge policy for new code, and does not contain code pushes to dev or jenkins:
+
+* 2014-09 release:
+    * 2014-09-02: code pushed to prod
+    * 2014-09-04: start of next dev period
+* 2014-10 release:
+    * 2014-09-27: merge freeze
+    * 2014-10-02: code pushed to prod
+    * 2014-10-04: start of next dev period
+* 2014-11 release:
+    * 2014-10-23: merge freeze
+    * 2014-11-02: code pushed to prod
+    * 2014-11-04: start of next dev period
+* 2014-12 release (cancelled):
+    * 2014-11-23: merge freeze
+    * 2014-12-01: prod push delayed to 2014-12-03
+    * 2014-12-04: prod push delayed to 2014-12-06
+    * 2014-12-06: prod push cancelled; start of next dev period
+* 2015-01 release:
+    * 2014-12-24: merge freeze
