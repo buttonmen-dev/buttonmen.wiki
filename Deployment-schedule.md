@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2015-01-04, we are in a development period and all merges are allowed
-* On 2015-01-23, the freeze for the February release will begin
+* As of 2015-02-02, we are in a merge freeze to check for problems with the February release
+* On 2015-02-04, we will decide whether the February release was successful, and move to a dev footing if so
 
 # Overall schedule
 
@@ -92,3 +92,6 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2014-12-24: merge freeze
     * 2015-01-02: code pushed to prod
     * 2014-01-04: start of next dev period
+* 2015-02 release:
+    * 2015-01-24: merge freeze
+    * 2015-02-02: code pushed to prod
