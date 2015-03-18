@@ -91,11 +91,12 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2015-01 release:
     * 2014-12-24: merge freeze
     * 2015-01-02: code pushed to prod
-    * 2014-01-04: start of next dev period
+    * 2015-01-04: start of next dev period
 * 2015-02 release:
     * 2015-01-24: merge freeze
     * 2015-02-02: code pushed to prod
-    * 2014-02-04: start of next dev period
+    * 2015-02-04: start of next dev period
 * 2015-03 release:
     * 2015-02-23: merge freeze
     * 2015-03-02: code pushed to prod
+    * 2015-03-18: start of next dev period (no reason for delay)
