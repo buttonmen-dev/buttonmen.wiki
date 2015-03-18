@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2015-03-02, we are in a merge freeze after the March prod release
-* On 2015-03-04, we will return to development unless major problems are found
+* As of 2015-03-18, we are in a development period for the April prod release
+* On 2015-03-23, we will decide whether to have an April release (but may stay in development through April)
 
 # Overall schedule
 
