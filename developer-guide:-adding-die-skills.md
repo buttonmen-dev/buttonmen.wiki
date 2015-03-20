@@ -15,3 +15,4 @@
 * If there is logic that requires a UI component, or causes information to be stored in the database, add the appropriate logic to BMInterface, and unit tests to BMInterfaceTest
 * Test behaviour via vagrant or AMP stack
 * Add skill to tools/api-client/python/lib/bmutils.py
+* Update list of supported skills on the wiki
