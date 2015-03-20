@@ -31,10 +31,11 @@ Currently, we support these skills (see below for explanations, ordered alphabet
 * ? : Mood Swing
 * / : Option
 * % : Radioactive
+* ` : Warrior
 
 Coming soon:
 * b : Boom
-* % : Radioactive
+* ^ : Time and Space
 
 
 As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the button, then you're probably dealing with unsupported skills. 
@@ -44,7 +45,7 @@ Skill explanations:
 
 * \+ : Auxiliary - These are optional extra dice. Before each game, both players decide whether or not to play with their Auxiliary Dice. Only if both players choose to have them will they be in play.
 
-* B : Berserk - These dice cannot participate in Skill Attacks; instead they can make a Berserk Attack. These work exactly like Speed Attacks - one Berserk Die can capture any number of dice which add up exactly to its value. Once a Berserk Die performs a Berserk Attack, it is replaced with a non-berserk die with half the number of sides it previously had, rounding up. It also loses any Swing/Mood Swing/Mad Swing characteristics it may have had.  
+* B : Berserk - These dice cannot participate in Skill Attacks; instead they can make a Berserk Attack. These work exactly like Speed Attacks - one Berserk Die can capture any number of dice which add up exactly to its value. Once a Berserk Die performs a Berserk Attack, it is replaced with a non-berserk die with half the number of sides it previously had, rounding up.
     - Dice with both Berserk and Mighty skills will first halve in size, and then grow.
     - Dice with both Berserk and Speed skills may choose to make either kind of attack.
     - Dice with both Berserk and Weak skills will first halve in size, and then shrink.
@@ -126,3 +127,5 @@ Skill explanations:
 * h : Weak - When a Weak Die rerolls for any reason, it first shrinks from its current size to the next smaller size in the list of "standard" die sizes (1, 2, 4, 6, 8, 10, 12, 16, 20, 30). 
     - Dice with both Fire and Weak skills do not shrink when firing, only when actually rolling.
     - Dice with both Berserk and Weak skills will first halve in size, and then shrink.
+
+* ` : Warrior - These are extra dice which may be brought into play during a round, by using one of them to a Skill Attack. Once a Warrior die is brought into play, it loses the Warrior skill for the rest of the round. After the round, the die regains the Warrior skill to start the next round. While they are out of play, Warrior dice are completely out of play: They aren\'t part of your starting dice, they don\'t count for initiative, they can\'t be attacked, none of their other skills can be used, etc. The only thing they can do is participate in a Skill attack. Only one Warrior Die may be used in any given Skill Attack, and that Skill Attack must include one or more dice that are already in play as well (i.e. you can\'t make a single-die Skill Attack with a Warrior die). The Warrior die adds its value to the Skill Attack. After the target die is captured, the Warrior loses the Warrior skill, any other skills on the die become active, and the former Warrior die is treated exactly like a regular die for the remainder of the round. Adding a Warrior die to a Skill Attack is always optional; even if you have no other legal attack, you can choose to pass rather than using a Warrior die, if you prefer.
