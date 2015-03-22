@@ -3,4 +3,4 @@ This page is an incomplete list of decisions about the rules of Button Men as im
 ## Trip attacks
 
 * Does the attacking die split on an unsuccessful trip attack where one die is radioactive?  Yes.  Radioactive triggers at attack time, not capture time.  See [#1432](https://github.com/buttonmen-dev/buttonmen/issues/1432)
-* Does a morphing trip die morph as the result of an unsuccessful trip attack?  No.  Morphing triggers at capture time, not at attack time.  See [https://github.com/buttonmen-dev/buttonmen/issues/802]
+* Does a morphing trip die morph as the result of an unsuccessful trip attack?  No.  Morphing triggers at capture time, not at attack time.  See [#802](https://github.com/buttonmen-dev/buttonmen/issues/802)
