@@ -25,6 +25,7 @@ Currently, we support these skills (see below for explanations, ordered alphabet
 * s : Shadow
 * t : Trip
 * v : Value
+* w : Slow
 * z : Speed
 * \+ : Auxiliary
 * & : Mad Swing
@@ -107,6 +108,8 @@ Skill explanations:
 * s : Shadow - These dice are normal in all respects, except that they cannot make Power Attacks. Instead, they make inverted Power Attacks, called "Shadow Attacks." To make a Shadow Attack, Use one of your Shadow Dice to capture one of your opponent's dice. The number showing on the die you capture must be greater than or equal to the number showing on your die, but within its range. For example, a shadow 10-sided die showing a 2 can capture a die showing any number from 2 to 10.  
     - Dice with both Shadow and Stinger skills can singly attack with any value from the min to the max of the die (making a shadow attack against a die whose value is greater than or equal to their own, or a skill attack against a die whose value is lower than or equal to their own).
     - Dice with both Shadow and Trip skills always determine their success or failure at Trip Attacking via a Power Attack.
+
+* w : Slow - These dice are not counted for the purposes of initiative.
 
 * z : Speed - These dice can also make Speed Attacks, which are the equivalent of inverted Skill Attacks. In a Speed Attack, one Speed Die can capture any number of dice which add up exactly to its value.  
     - Dice with both Berserk and Speed skills may choose to make either kind of attack.
