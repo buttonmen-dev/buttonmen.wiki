@@ -1,6 +1,7 @@
 # Adding a new die skill
 
 * Add skill abbreviation to BMSkill->skill_name_abbreviation_mapping()
+* Fix unit tests for BMBtnSkillRandomBMMixed
 * Create new engine file BMSkill\*, and create a new class extending BMSkill (or another BMSkill\* class)
 * Create new test file BMSkill\*Test
 * Work out where the skill will be hooked in BMGame. If there is no code there yet to handle die hooks, add it. Add all these hooks to $BMSkill\*->hooked_methods
