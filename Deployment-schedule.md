@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2015-04-06, we are in a merge freeze to evaluate the April bugfix release
-* On 2015-04-08, we will return to development barring major problems in prod
+* As of 2015-05-02, we are in a merge freeze to evaluate the May bugfix release
+* On 2015-05-04, we will return to development barring major problems in prod
 
 # Overall schedule
 
@@ -104,3 +104,6 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2015-03-30: merge freeze
     * 2015-04-06: code pushed to prod
     * 2015-04-08: start of next dev period
+* 2015-05 release:
+    * 2015-04-28: merge freeze
+    * 2015-05-02: code pushed to prod
