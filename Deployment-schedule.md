@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2015-05-04, we are in a period of development for the June release
-* On 2015-05-23, we will enter a merge freeze for the June release
+* As of 2015-06-04, we are in a merge freeze to verify the June release
+* On 2015-06-06, we will decide whether to move to a dev footing and allow merges
 
 # Overall schedule
 
@@ -108,3 +108,6 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2015-04-28: merge freeze
     * 2015-05-02: code pushed to prod
     * 2015-05-04: start of next dev period
+* 2015-06 release:
+    * 2015-05-24: merge freeze (effectively)
+    * 2015-06-04: code pushed to prod
