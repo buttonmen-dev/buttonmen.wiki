@@ -5,6 +5,7 @@ For the most up-to-date list of skills supported, see the function skill_name_ab
 
 Currently, we support these skills (see below for explanations, ordered alphabetically by skill name):
 
+* b : Boom
 * B : Berserk
 * c : Chance
 * D : Doppelganger
@@ -33,10 +34,10 @@ Currently, we support these skills (see below for explanations, ordered alphabet
 * / : Option
 * % : Radioactive
 * ` : Warrior
+* ^ : Time and Space
 
 Coming soon:
-* b : Boom
-* ^ : Time and Space
+* G : Rage
 
 
 As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the button, then you're probably dealing with unsupported skills. 
@@ -104,6 +105,8 @@ Skill explanations:
     - Dice with both Radioactive and Berserk skills making a berserk attack targeting a SINGLE die are first replaced with non-berserk dice with half their previous number of sides, rounding up, and then decay
     - Dice with both Radioactive and Morphing skills first morph into the size of the captured die, and then decay
     - Dice with both Radioactive and Doppelganger first decay, then each of the "decay products" are replaced by exact copies of the die they captured
+
+* G : Rage - If a Rage die is captured, then the owner of the Rage Die adds a new die to their pool of the same size and ability of the Rage die that was taken, except that it loses the Rage ability. If a Rage Die participates in an Attack, it loses its Rage ability. IMPORTANT: Rage dice do not count for determining who goes first.
 
 * r : Reserve - These are extra dice which may be brought into play part way through a game. Each time you lose a round you may choose another of your Reserve Dice; it will then be in play for all future rounds.
 
