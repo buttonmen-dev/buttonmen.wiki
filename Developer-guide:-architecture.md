@@ -16,8 +16,8 @@ A checked out copy of the buttonweavers codebase, e.g. from https://github.com/b
 deploy/database: database schema and static contents
 src/engine: the backend engine
 src/api: the API
-src/ui/: the web UI static pages and JS
-tools/api-client/: alternative API clients we maintain
+src/ui: the web UI static pages and JS
+tools/api-client: alternative API clients we maintain
 ```
 
 ## Development lifecycle
