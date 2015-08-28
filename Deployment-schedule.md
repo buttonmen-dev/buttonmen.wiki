@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2015-08-02, we are in a merge freeze to verify the August release
-* On 2015-08-04, we will decide whether the August release is stable enough to return to a dev footing
+* As of 2015-08-28, we are in a merge freeze to test the code for the September prod release
+* On 2015-09-02, the September prod release will happen
 
 # Overall schedule
 
@@ -119,3 +119,6 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2015-08 release:
     * 2015-07-23: merge freeze
     * 2015-08-02: code pushed to prod
+    * 2015-08-04: start of next dev period
+* 2015-09 release:
+    * 2015-08-28: merge freeze
