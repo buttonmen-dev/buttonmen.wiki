@@ -1,3 +1,5 @@
+**WARNING: this page is somewhat obsolete, and needs a rewrite.  It does not currently describe our general workflow**
+
 When starting out with a new issue, make a branch in your forked repository of upstream/master by default, unless there is some other more appropriate branch. The new branch should be given a name starting with the issue number that you are trying to address, followed by a short human-readable summary.
 
 `git checkout upstream/master`
