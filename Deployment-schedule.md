@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2015-10-04, all merges of new code are allowed
-* On 2015-10-23, we will enter a merge freeze to prepare for the November prod release
+* As of 2015-11-06, we are in a merge freeze to look for bugs in the November prod release
+* On 2015-11-08, we will decide whether to end the merge freeze
 
 # Overall schedule
 
@@ -128,3 +128,6 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2015-09-25: merge freeze
     * 2015-10-02: code pushed to prod
     * 2015-10-04: start of next dev period
+* 2015-11 release:
+    * 2015-11-03: merge freeze
+    * 2015-11-06: code pushed to prod
