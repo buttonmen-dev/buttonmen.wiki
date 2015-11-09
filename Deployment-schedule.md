@@ -5,7 +5,7 @@ The rest of this page describes the deployment and merge schedule.
 # What's happening now?
 
 * As of 2015-11-08, all merges are allowed to add new code for the December release
-* On 2015-11-27, we will enter a merge freeze to prepare for the November release
+* On 2015-11-27, we will enter a merge freeze to prepare for the December release
 
 # Overall schedule
 
