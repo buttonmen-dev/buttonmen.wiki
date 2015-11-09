@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2015-11-06, we are in a merge freeze to look for bugs in the November prod release
-* On 2015-11-08, we will decide whether to end the merge freeze
+* As of 2015-11-08, all merges are allowed to add new code for the December release
+* On 2015-11-27, we will enter a merge freeze to prepare for the November release
 
 # Overall schedule
 
@@ -33,7 +33,7 @@ The primary purpose of the dev site is to support that schedule.  During phase 1
     * on the scheduled date for the prod fix:
         * push code to prod
         * schedule a date to make another call about whether things are now stable
-* days 04-N (depending on decision above) - 22: new development      
+* days 04-N (depending on decision above) - 26/27: new development      
     * barring emergencies, we won't push to prod again until the next month
     * freeze is lifted; anything can be merged
     * on each of days 7, 11, 15, 19:
@@ -41,7 +41,7 @@ The primary purpose of the dev site is to support that schedule.  During phase 1
         * otherwise, push any new code to dev
     * other than the scheduled pushes, focus on merging code, not on pushing to dev
 * days 23 - 01 (of next month): prepare for push to prod next month:
-    * on day 23:
+    * 5 days before the next prod release (usually the 27th or 28th):
         * if master is known to be seriously broken (dev-blocker tickets exist), remind people to drop everything and fix those so we can push to dev
         * otherwise, push any new code to dev
     * freeze on merging pulls for new functionality not yet on dev
@@ -131,3 +131,4 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2015-11 release:
     * 2015-11-03: merge freeze
     * 2015-11-06: code pushed to prod
+    * 2015-11-09: start of next dev period
