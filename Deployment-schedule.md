@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2016-01-05, we are in a merge freeze to validate the January release
-* On 2016-01-07, we will return to open development if all is well
+* As of 2016-01-10, we are in an open development cycle to prepare for the February release
+* On 2016-01-28, we will enter a merge freeze for the February release
 
 # Overall schedule
 
@@ -40,7 +40,7 @@ The primary purpose of the dev site is to support that schedule.  During phase 1
         * if master is known to be seriously broken (dev-blocker tickets exist), remind people to drop everything and fix those so we can push to dev
         * otherwise, push any new code to dev
     * other than the scheduled pushes, focus on merging code, not on pushing to dev
-* days 23 - 01 (of next month): prepare for push to prod next month:
+* days 27 - 01 (of next month): prepare for push to prod next month:
     * 5 days before the next prod release (usually the 27th or 28th):
         * if master is known to be seriously broken (dev-blocker tickets exist), remind people to drop everything and fix those so we can push to dev
         * otherwise, push any new code to dev
