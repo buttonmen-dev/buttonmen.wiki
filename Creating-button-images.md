@@ -6,6 +6,7 @@
 * Scale the selection to 145x145 to allow space for the shadow: Layer -> Scale Layer -> 145 -> Scale
 * Zoom the image to 400%: View -> Zoom -> 400%
 * Import the shadow as a layer: File -> Open as layers -> shadow.png
+ (file found in https://gist.github.com/alwayslurking/c8da68a0faec7e33b2c0 )
 * Open the Layers dialogue: Windows -> Dockable Dialogues -> Layers
 * Make sure the imported layer is on top and selected
 * Choose the Move tool and set it to Move the active layer
