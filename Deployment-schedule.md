@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2016-02-02, we are in a merge freeze to verify the February release
-* On 2016-02-04, we will return to open development
+* As of 2016-02-04, we are in a period of open development for the March release
+* On 2016-02-26, we will freeze development in preparation for the March release
 
 # Overall schedule
 
