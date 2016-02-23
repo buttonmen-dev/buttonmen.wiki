@@ -24,4 +24,5 @@
 * [[Deploying commits to the production branch on Github]]
 
 ## Materiel
+* [[Button art guidelines]]
 * [[Creating button images]]
