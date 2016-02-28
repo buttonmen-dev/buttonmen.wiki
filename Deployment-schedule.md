@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2016-02-04, we are in a period of open development for the March release
-* On 2016-02-26, we will freeze development in preparation for the March release
+* As of 2016-02-28, we are in a merge freeze for the March release
+* On 2016-03-03, we will release code to prod
 
 # Overall schedule
 
@@ -144,3 +144,5 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2016-01-28: merge freeze
     * 2016-02-02: code pushed to prod
     * 2016-02-04: start of next dev period
+* 2016-03 release: [#1941](https://github.com/buttonmen-dev/buttonmen/issues/1941)
+    * 2016-02-28: merge freeze
