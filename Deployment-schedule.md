@@ -152,3 +152,4 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2016-03-28: merge freeze
     * 2016-04-06: code pushed to prod
     * 2016-04-09: start of next dev period
+* 2016-05 release: [#1980](https://github.com/buttonmen-dev/buttonmen/issues/1980)
