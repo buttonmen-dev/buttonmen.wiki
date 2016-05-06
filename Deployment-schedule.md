@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2016-05-02, we are in a merge freeze while the May release is validated
-* On 2016-05-04, we will decide whether to go back to open development
+* As of 2016-05-04, we are in a period of open development for the June release
+* On 2016-05-28, we will enter a merge freeze for the June release
 
 # Overall schedule
 
@@ -155,3 +155,5 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2016-05 release: [#1980](https://github.com/buttonmen-dev/buttonmen/issues/1980)
     * 2016-04-28: merge freeze
     * 2016-05-02: code pushed to prod
+    * 2016-05-04: start of next dev period
+* 2016-06 release: [#1986](https://github.com/buttonmen-dev/buttonmen/issues/1986)
