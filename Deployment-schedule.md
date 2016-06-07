@@ -4,8 +4,8 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2016-05-04, we are in a period of open development for the June release
-* On 2016-05-28, we will enter a merge freeze for the June release
+* As of 2016-06-06, we are in a period of open development for the July release
+* On 2016-06-27, we will enter a merge freeze for the July release
 
 # Overall schedule
 
