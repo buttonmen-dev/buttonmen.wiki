@@ -34,11 +34,9 @@ Currently, we support these skills (see below for explanations, ordered alphabet
 * ? : Mood Swing
 * / : Option
 * % : Radioactive
+* ! : Turbo
 * ` : Warrior
 * ^ : Time and Space
-
-Next up:
-* ! : Turbo Swing
 
 
 As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the button, then you're probably dealing with unsupported skills. 
@@ -132,6 +130,10 @@ Skill explanations:
 * t : Trip - These dice can also make Trip Attacks. To make a Trip Attack, choose any one opposing die as the Target. Roll both the Trip Die and the Target, then compare the numbers they show. If the Trip Die now shows an equal or greater number than the Target, the Target is captured. Otherwise, the attack merely has the effect of re-rolling both dice. A Trip Attack is illegal if it has no chance of capturing (this is possible in the case of a Trip-1 attacking a Twin Die). IMPORTANT: Trip Dice do not count for determining who goes first.  
     - Dice with both Queer and Trip skills always determine their success or failure at Trip Attacking via a Power Attack.  
     - Dice with both Shadow and Trip skills always determine their success or failure at Trip Attacking via a Power Attack.
+
+* ! : Turbo - After your starting roll, you may change the size of a Turbo Swing or Option die every time you roll it. Decide on a size first that is valid for the Swing or Option type, then roll the new die as usual.
+    - If a Turbo Die is rerolled because it is the target of a Boom attack, then the size cannot be changed.
+    - 'If a Turbo Die is rerolled because it is the target of a Trip attack, then the size cannot be changed.
 
 * v : Value - These dice are not scored like normal dice. Instead, a Value Die is scored as if the number of sides it has is equal to the value that it is currently showing. If a Value Die is ever part of an attack, all dice that are captured become Value Dice (i.e. They are scored by the current value they are showing when they are captured, not by their size.)  
     - Dice with both Null and Value skills are Null.  
