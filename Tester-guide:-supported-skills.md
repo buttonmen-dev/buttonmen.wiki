@@ -133,7 +133,7 @@ Skill explanations:
 
 * ! : Turbo - After your starting roll, you may change the size of a Turbo Swing or Option die every time you roll it. Decide on a size first that is valid for the Swing or Option type, then roll the new die as usual.
     - If a Turbo Die is rerolled because it is the target of a Boom attack, then the size cannot be changed.
-    - 'If a Turbo Die is rerolled because it is the target of a Trip attack, then the size cannot be changed.
+    - If a Turbo Die is rerolled because it is the target of a Trip attack, then the size cannot be changed.
 
 * v : Value - These dice are not scored like normal dice. Instead, a Value Die is scored as if the number of sides it has is equal to the value that it is currently showing. If a Value Die is ever part of an attack, all dice that are captured become Value Dice (i.e. They are scored by the current value they are showing when they are captured, not by their size.)  
     - Dice with both Null and Value skills are Null.  
