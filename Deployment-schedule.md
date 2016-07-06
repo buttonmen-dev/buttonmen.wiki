@@ -1,11 +1,11 @@
-As of September 2014, we are following a calendar for deployment in which we plan to push new code to the prod site (www.buttonweavers.com) monthly, and to push code to the dev site (dev.buttonweavers.com) and approve code merges to the master branch, as needed to support the monthly prod code push. 
+Since September 2014, we have been following a calendar for deployment in which we plan to push new code to the prod site (www.buttonweavers.com) monthly, and to push code to the dev site (dev.buttonweavers.com) and approve code merges to the master branch, as needed to support the monthly prod code push. 
 
 The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2016-07-04, we are in a merge freeze to validate the July release
-* On 2016-07-06, we will decide whether to enter open development for the August release
+* As of 2016-07-06, we are in a period of open development for the August release
+* On 2016-07-28, we will enter a merge freeze for the August release
 
 # Overall schedule
 
@@ -163,3 +163,5 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2016-07 release: [#2056](https://github.com/buttonmen-dev/buttonmen/issues/2056)
     * 2016-07-02: merge freeze
     * 2016-07-04: code pushed to prod
+    * 2016-07-06: start of next dev period
+* 2016-08 release: [#2062](https://github.com/buttonmen-dev/buttonmen/issues/2062)
