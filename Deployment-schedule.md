@@ -1,72 +1,41 @@
-Since September 2014, we have been following a calendar for deployment in which we plan to push new code to the prod site (www.buttonweavers.com) monthly, and to push code to the dev site (dev.buttonweavers.com) and approve code merges to the master branch, as needed to support the monthly prod code push. 
+Since September 2014, we have been following a calendar for deployment in which we push new code to the prod site (www.buttonweavers.com) monthly.  Starting in November 2016, we will be doing pre-prod testing over the course of each month using two sites: the dev site (dev.buttonweavers.com), where any code can be installed provided it passes automated testing, and the staging site (staging.buttonweavers.com), where code destined for the next month's prod release is tested.
 
 The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2016-08-02, we are in a merge freeze to validate the August release
-* On 2016-08-04, we will decide whether to enter open development for the September release
+* As of 2016-11-06, we are in a period of open development for the December release
 
 # Overall schedule
 
-On day 2 of each month, we push new code to prod.  The remainder of the month is divided into three sections: (1) fixing bugs in what got pushed to prod; (2) approving new code and getting it onto dev; (3) preparing for the next push to prod.
+On day 2 of each month, we push new code to prod.  To support that schedule, around the middle of each month, we make a decision about which changes which have been tested on the dev site are ready to go to prod.  Those changes are all loaded on the staging site, and in the latter half of each month, we look for regressions on staging and prepare for the release.
 
-We have limited time and only two sites, so the code is single-tracked except in case of emergencies --- the master, dev, and prod branches of the code (the last two correspond to the dev and prod sites) sit in a line: what gets accepted to master gets pushed to dev, and what's in dev gets pushed to prod within a month.  So our model requires small changes that can be tested on dev for less than a month before going to prod.
-
-The primary purpose of the dev site is to support that schedule.  During phase 1 of the month, dev is kept in sync with prod except for critical bugfixes which will be pushed to prod immediately once they're tested.  Phase 2 of the month is the only time new code can be tested on dev, so we try to test as much new code as possible.  During phase 3, the dev branch has to become stable enough to become the prod branch, so new functionality is blocked and only bugfixes are allowed.
+At any time during the month, new code can be tested on the dev site --- the dev branch of the codebase is independent of the master -> staging -> prod pipeline.  The dev site is not guaranteed to be stable or functional, and, while we try to keep it running and maintain continuity in its database, in the worst case, we may need to wipe and rebuild the dev site database and we will not make heroic efforts to avoid this.
 
 ## The monthly schedule, by day
 
 * days 02 - 03: initial push/test to prod:
     * on day 02, push code to prod
-    * freeze on merging pulls for new functionality not yet on prod
     * merge pulls with bugfixes for code currently on prod
-    * push bugfixes merges to dev aggressively, for testing
+    * push bugfixes merges to staging aggressively, for testing, and make sure bugfixes also get pushed to dev for consistency.
 * day 04: make a call about how the push went:
     * based on outstanding bug reports from prod, choose one of:
-        1. The push went badly: schedule a second push to prod, sometime between the next day and a week out.  keep the merge freeze in place.
+        1. The push went badly: schedule a second push to prod, sometime between the next day and a week out.  Continue to aggressively test fixes on staging and dev.
         2. The push went well: end the merge freeze and move to a development footing
-* WHILE we're still responding to a bad prod push:
-    * continue freeze on merging pulls for new functionality not yet on prod
-    * continue to merge pulls with bugfixes for code currently on prod  
-    * continue to push bugfixes merges to dev aggressively, for testing 
-    * on the scheduled date for the prod fix:
-        * push code to prod
-        * schedule a date to make another call about whether things are now stable
-* days 04-N (depending on decision above) - 26/27: new development      
+* days 04-N (depending on decision above) - 15: new development
     * barring emergencies, we won't push to prod again until the next month
-    * freeze is lifted; anything can be merged
-    * on each of days 7, 11, 15, 19:
-        * if master is known to be seriously broken (dev-blocker tickets exist), remind people to drop everything and fix those so we can push to dev
-        * otherwise, push any new code to dev
-    * other than the scheduled pushes, focus on merging code, not on pushing to dev
-* days 27 - 01 (of next month): prepare for push to prod next month:
-    * 5 days before the next prod release (usually the 27th or 28th):
-        * if master is known to be seriously broken (dev-blocker tickets exist), remind people to drop everything and fix those so we can push to dev
-        * otherwise, push any new code to dev
-    * freeze on merging pulls for new functionality not yet on dev
-    * merge pulls which fix/complete functionality currently on dev
-    * push fixes to dev aggressively, for testing
-
-## The monthly schedule of when code is pushed to sites
-
-* prod site (www.buttonweavers.com):
-    * day 02: push major new code
-    * day 05-N (if needed): push bugfixes
-* dev site (dev.buttonweavers.com):
-    * days 02 - N (if needed): push prod bugfixes, test heavily
-    * day 07: push new functionality, test it
-    * day 11: push new functionality, test it
-    * day 15: push new functionality, test it
-    * day 19: push new functionality, test it
-    * day 23: push last new functionality, keep testing it
-    * days 24-01: push bugfixes, test heavily
-
-## The monthly schedule of when new functionality can be merged
-
-* days 02 - 04-N (depending): only merge bugfixes for code on prod
-* days 05-N (depending) - 22: all merges allowed
-* days 23 - 01: only merge bugfixes/completions for code already on dev
+    * merge proposed changes into the dev branch and try to update the dev site at least every few days 
+* days 16 - 19: decide on changes for next month's release:
+    * compile a list of all branches which have been merged into dev but not into master, and open a ticket proposing merging these into master
+    * for each issue to be merged, require:
+        * at least one person to weigh in that they have tested the proposed change and it is good
+        * no dissenters weighing in that the proposed change should not be made
+        * in case of disagreements, discuss and reach a rough consensus
+* days 20 - 01: prepare for push to prod by testing on staging:
+    * on day 20, merge all agreed-upon pulls to master, and load them onto the staging site
+    * after day 20, do not merge any pulls to master which have new functionality not yet on staging
+    * merge and load pulls which fix/complete functionality currently on staging 
+    * push fixes to staging aggressively, for testing
 
 # Log of activity under this schedule
 
@@ -167,3 +136,5 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2016-08 release: [#2062](https://github.com/buttonmen-dev/buttonmen/issues/2062)
     * 2016-07-28: merge freeze
     * 2016-08-02: code pushed to prod
+* 2016-12 release:
+    * 2016-11-06: start of dev period
