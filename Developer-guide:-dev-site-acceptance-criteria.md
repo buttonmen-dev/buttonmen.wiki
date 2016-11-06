@@ -1,4 +1,4 @@
-This page documents the acceptance criteria for a pull request to be accepted into the "dev" branch and loaded onto dev.buttonweavers.com.
+This page documents the acceptance criteria for a pull request to be accepted into the "dev" branch and loaded onto dev.buttonweavers.com:
 
 * The pull must be from a feature branch in an individual contributor's buttonmen repo
 * The pull must be to `buttonmen-dev:dev`
@@ -9,3 +9,6 @@ This page documents the acceptance criteria for a pull request to be accepted in
 * The pull must not remove test code (if there is a need to remove test code, the code will have to be more carefully reviewed)
 * If the pull adds significant code, the pull must add enough tests to keep PHP and JS code coverage percentages at their previous level
 * If the pull contains database changes, the changes must apply identically to fresh DB loads and to DB updates (the reviewer should do an update-vs-reload test to verify this)
+
+Special cases:
+* If a pull is found to break dev site functionality, the fix must add test code which reproduces the regression, in addition to the fix
