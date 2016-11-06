@@ -9,6 +9,7 @@ This page documents the acceptance criteria for a pull request to be accepted in
 * The pull must not remove test code (if there is a need to remove test code, the code will have to be more carefully reviewed)
 * If the pull adds significant code, the pull must add enough tests to keep PHP and JS code coverage percentages at their previous level
 * If the pull contains database changes, the changes must apply identically to fresh DB loads and to DB updates (the reviewer should do an update-vs-reload test to verify this)
+* The code must not contain anything so offensive we are unwilling to have it in our codebase (this is necessarily subjective, and hopefully unlikely to come up)
 
 Special cases:
 * If a pull is found to break dev site functionality, the fix must add test code which reproduces the regression, in addition to the fix
