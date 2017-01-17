@@ -24,7 +24,10 @@ At any time during the month, new code can be tested on a standalone dev site --
         2. The push went well: end the merge freeze and move to a development footing
 * any time during the month: new development
     * as changes are proposed, approve them for dev site testing based on the [minimal dev site acceptance criteria](https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide:-dev-site-acceptance-criteria)
-    * stand up a dev site with each change, and link it from the [dev site index](https://github.com/buttonmen-dev/buttonmen/wiki/Dev-site-index)
+    * for each change which passes the minimal criteria:
+        * stand up a one-off dev site with the change
+        * link the change from the [dev site index](https://github.com/buttonmen-dev/buttonmen/wiki/Dev-site-index)
+        * link the change from the master issue for the next month's release, so that people can get e-mail notification of the new dev site
 * days 04 - 18: merge approved changes
     * for each issue to be merged, require:
         * the change to be on a dev site for at least 3 days to give people a chance to test
