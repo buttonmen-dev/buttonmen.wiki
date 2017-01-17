@@ -4,13 +4,13 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2016-11-06, we are in a period of open development for the December release
+* As of 2017-01-15, we are in a merge freeze for post-release validation of the January prod release.
 
 # Overall schedule
 
-On day 2 of each month, we push new code to prod.  To support that schedule, around the middle of each month, we make a decision about which changes which have been tested on the dev site are ready to go to prod.  Those changes are all loaded on the staging site, and in the latter half of each month, we look for regressions on staging and prepare for the release.
+On day 2 of each month, we push new code to prod.  To support that schedule, we test changes on individual per-change dev sites.  During the first half of the month, any changes which are approved by one person other than the original committer, and not vetoed by anyone after a period of a few days, are merged into master.  Around the middle of each month, we stop accepting new merges to master.  At that point, we push from master to the staging site, and in the latter half of each month, we look for regressions on staging and prepare for the release.
 
-At any time during the month, new code can be tested on the dev site --- the dev branch of the codebase is independent of the master -> staging -> prod pipeline.  The dev site is not guaranteed to be stable or functional, and, while we try to keep it running and maintain continuity in its database, in the worst case, we may need to wipe and rebuild the dev site database and we will not make heroic efforts to avoid this.
+At any time during the month, new code can be tested on a standalone dev site --- this code is tested prior to being merged, which keeps it independent of the master -> staging -> prod pipeline.  Standalone dev sites are not guaranteed to be stable or functional.  Standalone dev sites are loaded using a copy of the staging database, which is downloaded at the beginning of each month and maintained with all DB changes which have been merged into master.
 
 ## The monthly schedule, by day
 
@@ -22,17 +22,17 @@ At any time during the month, new code can be tested on the dev site --- the dev
     * based on outstanding bug reports from prod, choose one of:
         1. The push went badly: schedule a second push to prod, sometime between the next day and a week out.  Continue to aggressively test fixes on staging and dev.
         2. The push went well: end the merge freeze and move to a development footing
-* days 04-N (depending on decision above) - 15: new development
-    * barring emergencies, we won't push to prod again until the next month
-    * merge proposed changes into the dev branch and try to update the dev site at least every few days 
-* days 16 - 19: decide on changes for next month's release:
-    * compile a list of all branches which have been merged into dev but not into master, and open a ticket proposing merging these into master
+* any time during the month: new development
+    * as changes are proposed, approve them for dev site testing based on the [minimal dev site acceptance criteria](https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide:-dev-site-acceptance-criteria)
+    * stand up a dev site with each change, and link it from the [dev site index](https://github.com/buttonmen-dev/buttonmen/wiki/Dev-site-index)
+* days 04 - 18: merge approved changes
     * for each issue to be merged, require:
+        * the change to be on a dev site for at least 3 days to give people a chance to test
         * at least one person to weigh in that they have tested the proposed change and it is good
         * no dissenters weighing in that the proposed change should not be made
         * in case of disagreements, discuss and reach a rough consensus
-* days 20 - 01: prepare for push to prod by testing on staging:
-    * on day 20, merge all agreed-upon pulls to master, and load them onto the staging site
+* days 19 - 01: prepare for push to prod by testing on staging:
+    * on day 19, do a pull from master to staging, and load new code onto the staging site
     * after day 20, do not merge any pulls to master which have new functionality not yet on staging
     * merge and load pulls which fix/complete functionality currently on staging 
     * push fixes to staging aggressively, for testing
