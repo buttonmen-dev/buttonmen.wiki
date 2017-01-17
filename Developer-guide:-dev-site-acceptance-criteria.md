@@ -1,9 +1,7 @@
 This page documents the acceptance criteria for a pull request to be accepted into the "dev" branch and loaded onto dev.buttonweavers.com:
 
 * The pull must be from a feature branch in an individual contributor's buttonmen repo
-* The pull must be to `buttonmen-dev:dev`
-* There must be an identical linked pull to `buttonmen-dev:master` (for use if the pull is to be accepted to prod later)
-* The pull must not say it "fixes" an issue - we want the "fixes" language only in the staging pull, so the issue will remain open while code is being tested in dev
+* The pull must be to `buttonmen-dev:master`
 * The pull must contain a single commit for ease of reverting (rebase it until this is the case)
 * The pull must contain a link to a passing Jenkins run with the correct commit ID
 * The code must follow our basic high-level layout of what code goes in what directories
