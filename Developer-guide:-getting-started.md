@@ -1,6 +1,6 @@
 # How to start developing 
 
-We develop buttonmen using [this repo](https://github.com/buttonmen-dev/buttonmen/), [our Jenkins CI server for testing](http://jenkins.buttonweavers.com), and private development environments based on either Vagrant/VirtualBox or a native AMP stack.
+We develop buttonmen using [this repo](https://github.com/buttonmen-dev/buttonmen/), [our Jenkins CI server for testing](http://jenkins.buttonweavers.com:8080), and private development environments based on either Vagrant/VirtualBox or a native AMP stack.
 
 See https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide:-architecture for an overview of the architecture and processes.  This page is a todo list for getting setup.
 
