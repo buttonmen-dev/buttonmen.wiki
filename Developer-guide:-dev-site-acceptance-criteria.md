@@ -2,7 +2,7 @@ This page documents the acceptance criteria for a pull request to be accepted in
 
 * The pull must be from a feature branch in an individual contributor's buttonmen repo
 * The pull must be to `buttonmen-dev:master`
-* The pull must contain a single commit for ease of reverting (rebase it until this is the case)
+* The initial pull should contain a single commit for ease of reverting (rebase it until this is the case) --- later commits to the same branch should not be rebased until dev-site testing is complete 
 * The pull must contain a link to a passing Jenkins run with the correct commit ID
 * The code must follow our basic high-level layout of what code goes in what directories
 * The pull must not remove test code (if there is a need to remove test code, the code will have to be more carefully reviewed)
