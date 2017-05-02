@@ -4,7 +4,7 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2017-01-15, we are in a merge freeze for post-release validation of the January prod release.
+* As of 2017-05-02, we are in a merge freeze for post-release validation of the May prod release.
 
 # Overall schedule
 
