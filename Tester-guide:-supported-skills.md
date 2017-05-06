@@ -115,7 +115,7 @@ Skill explanations:
 
 * r : Reserve - These are extra dice which may be brought into play part way through a game. Each time you lose a round you may choose another of your Reserve Dice; it will then be in play for all future rounds.
 
-* \# : Rush - Rush Dice are exactly like Focus Dice but are worth zero points if you keep them.
+* \# : Rush - Rush Dice cannot perform Skill attacks, but can perform Speed attacks.
 
 * s : Shadow - These dice are normal in all respects, except that they cannot make Power Attacks. Instead, they make inverted Power Attacks, called "Shadow Attacks." To make a Shadow Attack, Use one of your Shadow Dice to capture one of your opponent's dice. The number showing on the die you capture must be greater than or equal to the number showing on your die, but within its range. For example, a shadow 10-sided die showing a 2 can capture a die showing any number from 2 to 10.  
     - Dice with both Shadow and Stinger skills can singly attack with any value from the min to the max of the die (making a shadow attack against a die whose value is greater than or equal to their own, or a skill attack against a die whose value is lower than or equal to their own).
