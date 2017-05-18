@@ -6,5 +6,5 @@ This page lists all dev sites which are currently active for testing.
 | [#2187](https://github.com/buttonmen-dev/buttonmen/issues/2187) | Added new set "The Core" | 2017-05-01 | [kickstarter](http://kickstarter.dev.buttonweavers.com/) | 75.101.228.47 |
 | [#2130](https://github.com/buttonmen-dev/buttonmen/issues/2130) | Added Steven Universe set | 2017-05-05 | [steven-universe](http://steven-universe.dev.buttonweavers.com/) | 54.224.217.1 |
 | [#1849](https://github.com/buttonmen-dev/buttonmen/issues/1849) | Added number of active games to overview | 2017-05-05 | [temporary](http://temporary.dev.buttonweavers.com/) | 54.146.5.143 |
-| [#2203](https://github.com/buttonmen-dev/buttonmen/issues/2203) | Added floating header for forums | 2017-05-18 | [54.237.176.83](http://54.237.176.83/) | 54.237.176.83 |
+| [#2203](https://github.com/buttonmen-dev/buttonmen/issues/2203) | Added floating header for forums | 2017-05-18 | [transient](http://transient.dev.buttonweavers.com/) | 54.237.176.83 |
 | - | Sandbox for blackshadowshade | 2017-05-15 | [54.237.129.212](http://54.237.129.212/) | 54.237.129.212 |
