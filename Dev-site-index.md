@@ -7,4 +7,5 @@ This page lists all dev sites which are currently active for testing.
 | [#2130](https://github.com/buttonmen-dev/buttonmen/issues/2130) | Added Steven Universe set | 2017-05-05 | [steven-universe](http://steven-universe.dev.buttonweavers.com/) | 54.224.217.1 |
 | [#1849](https://github.com/buttonmen-dev/buttonmen/issues/1849) | Added number of active games to overview | 2017-05-05 | [temporary](http://temporary.dev.buttonweavers.com/) | 54.146.5.143 |
 | [#2203](https://github.com/buttonmen-dev/buttonmen/issues/2203) | Added floating header for forums | 2017-05-18 | [transient](http://transient.dev.buttonweavers.com/) | 54.237.176.83 |
+| [#2210](https://github.com/buttonmen-dev/buttonmen/issues/2210) | Added Rush skill, take 3 | 2017-05-18 | [54.237.174.44](http://54.237.174.44/) | 54.237.174.44 |
 | - | Sandbox for blackshadowshade | 2017-05-15 | [54.237.129.212](http://54.237.129.212/) | 54.237.129.212 |
