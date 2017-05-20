@@ -4,7 +4,7 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2017-05-02, we are in a merge freeze for post-release validation of the May prod release.
+* As of 2017-05-04, we are in a period of open development for the June prod release.
 
 # Overall schedule
 
@@ -145,3 +145,5 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2017-03 release: [#2153](https://github.com/buttonmen-dev/buttonmen/issues/2153)
     * ?
     * 2017-05-02: code pushed to prod
+* 2017-06 release: [#2215](https://github.com/buttonmen-dev/buttonmen/issues/2215)
+    * 2017-05-04: start of dev period
