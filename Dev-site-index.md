@@ -1,7 +1,7 @@
 This page lists all dev sites which are currently active for testing.
 
 | PR # | PR description | Dev site creation date | Dev site name/link | Dev site IP | Next Step: What | Next Step: Who |
-| :---: | --- | --- | --- | --- |
+| :---: | --- | --- | --- | --- | --- | --- |
 | [#2178](https://github.com/buttonmen-dev/buttonmen/issues/2178) | Make swing input field trigger number pad on touch devices | 2017-04-29 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) | 54.160.0.59 | | |
 | [#2187](https://github.com/buttonmen-dev/buttonmen/issues/2187) | Added new set "The Core" | 2017-05-01 | [kickstarter](http://kickstarter.dev.buttonweavers.com/) | 75.101.228.47 | | |
 | [#2130](https://github.com/buttonmen-dev/buttonmen/issues/2130) | Added Steven Universe set | 2017-05-05 | [steven-universe](http://steven-universe.dev.buttonweavers.com/) | 54.224.217.1 | update branch with new recipes | shadowshade |
