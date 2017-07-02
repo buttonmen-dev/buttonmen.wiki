@@ -2,7 +2,6 @@ This page lists all dev sites which are currently active for testing.
 
 | PR # | PR description | Dev site creation date | Dev site name/link/IP | Next Step: What | Next Step: Who |
 | :---: | --- | --- | --- | --- | --- |
-| [#2178](https://github.com/buttonmen-dev/buttonmen/issues/2178) | Make swing input field trigger number pad on touch devices | 2017-04-29 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 54.160.0.59 | rebase for merge | shadowshade |
 | [#2187](https://github.com/buttonmen-dev/buttonmen/issues/2187) | Added new set "The Core" | 2017-05-01 | [kickstarter](http://kickstarter.dev.buttonweavers.com/) 75.101.228.47 | ? | ? |
 | [#2130](https://github.com/buttonmen-dev/buttonmen/issues/2130) | Added Steven Universe set | 2017-05-05 | [steven-universe](http://steven-universe.dev.buttonweavers.com/) 54.224.217.1 | playtest | playtesters |
 | [#1849](https://github.com/buttonmen-dev/buttonmen/issues/1849) | Added number of active games to overview | 2017-05-05 | [temporary](http://temporary.dev.buttonweavers.com/) 54.146.5.143 | get unit tests passing | glassonion, jota, shadowshade |
@@ -11,4 +10,4 @@ This page lists all dev sites which are currently active for testing.
 | [#2087](https://github.com/buttonmen-dev/buttonmen/issues/2087) | Backend changes to enable third party game creation | 2017-05-20 | [blip](http://blip.dev.buttonweavers.com/) 54.147.79.13 | rebase for merge | shadowshade |
 | - | Sandbox for blackshadowshade | 2017-05-15 | [54.237.129.212](http://54.237.129.212/) |  |  |
 
-Names for dev sites that aren't currently in use: momentary
+Names for dev sites that aren't currently in use: momentary, ephemeral
