@@ -8,6 +8,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2203](https://github.com/buttonmen-dev/buttonmen/issues/2203) | Added floating header for forums | 2017-05-18 | [transient](http://transient.dev.buttonweavers.com/) 54.237.176.83 | resolve safari UI glitch | shadowshade, ? |
 | [#2210](https://github.com/buttonmen-dev/buttonmen/issues/2210) | Added Rush skill, take 3 | 2017-05-18 | [fleeting](http://fleeting.dev.buttonweavers.com/) 54.237.174.44 | code deconflict/replay testing | shadowshade, glassonion |
 | [#2224](https://github.com/buttonmen-dev/buttonmen/issues/2224) | Force JS script files to cache | 2017-07-03 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 54.156.44.54 | testing | playtesters |
-| - | Sandbox for blackshadowshade | 2017-05-15 | [54.237.129.212](http://54.237.129.212/) |  |  |
+| [#614](https://github.com/buttonmen-dev/buttonmen/issues/614) [#615](https://github.com/buttonmen-dev/buttonmen/issues/615) | Stats for players and buttons | 2017-05-15 | [stats](http://stats.dev.buttonweavers.com/) 54.237.129.212 |  |  |
 
 Names for dev sites that aren't currently in use: momentary, blip
