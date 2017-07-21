@@ -145,5 +145,5 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2017-03 release: [#2153](https://github.com/buttonmen-dev/buttonmen/issues/2153)
     * ?
     * 2017-05-02: code pushed to prod
-* 2017-06 release: [#2215](https://github.com/buttonmen-dev/buttonmen/issues/2215)
+* 2017-08 release: [#2215](https://github.com/buttonmen-dev/buttonmen/issues/2215)
     * 2017-05-04: start of dev period
