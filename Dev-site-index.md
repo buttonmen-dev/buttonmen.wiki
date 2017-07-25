@@ -10,4 +10,4 @@ This page lists all dev sites which are currently active for testing.
 | [#2234](https://github.com/buttonmen-dev/buttonmen/issues/2234) | Added button history links | 2017-07-25 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 54.166.205.251 | playtest | playtesters |
 | [#614](https://github.com/buttonmen-dev/buttonmen/issues/614) [#615](https://github.com/buttonmen-dev/buttonmen/issues/615) | shadowshade's sandbox for player and button stats | 2017-05-15 | [stats](http://stats.dev.buttonweavers.com/) 54.237.129.212 | - | - |
 
-Names for dev sites that aren't currently in use: momentary, blip, ephemeral
+Names for dev sites that aren't currently in use: momentary, blip
