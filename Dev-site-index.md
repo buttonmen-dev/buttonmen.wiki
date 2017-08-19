@@ -9,7 +9,7 @@ This page lists all dev sites which are currently active for testing.
 | [#2210](https://github.com/buttonmen-dev/buttonmen/issues/2210) | Added Rush skill, take 3 | 2017-05-18 | [fleeting](http://fleeting.dev.buttonweavers.com/) 54.237.174.44 | code deconflict/replay testing | shadowshade, glassonion |
 | [#2234](https://github.com/buttonmen-dev/buttonmen/issues/2234) | Added button history links | 2017-07-25 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 54.166.205.251 | playtest | playtesters |
 | [#2103](https://github.com/buttonmen-dev/buttonmen/pull/2103) | Added logic to consider poison dice in the calculation of the "can still win" condition | 2017-08-13 | [momentary](http://momentary.dev.buttonweavers.com/) 54.224.87.125 | playtest | playtesters |
-| [#2244](https://github.com/buttonmen-dev/buttonmen/pull/2244) | Added third-party creator to game page | 2017-08-19 | [54.221.87.113](http://54.221.87.113/) 54.221.87.113 | playtest | playtesters |
+| [#2244](https://github.com/buttonmen-dev/buttonmen/pull/2244) | Added third-party creator to game page | 2017-08-19 | [blip](http://blip.dev.buttonweavers.com/) 54.221.87.113 | playtest | playtesters |
 | [#614](https://github.com/buttonmen-dev/buttonmen/issues/614) [#615](https://github.com/buttonmen-dev/buttonmen/issues/615) | shadowshade's sandbox for player and button stats | 2017-05-15 | [stats](http://stats.dev.buttonweavers.com/) 54.237.129.212 | - | - |
 
 Names for dev sites that aren't currently in use: blip
