@@ -12,4 +12,4 @@ This page lists all dev sites which are currently active for testing.
 | [#2244](https://github.com/buttonmen-dev/buttonmen/pull/2244) | Added third-party creator to game page | 2017-08-19 | [blip](http://blip.dev.buttonweavers.com/) 54.221.87.113 | playtest | playtesters |
 | [#614](https://github.com/buttonmen-dev/buttonmen/issues/614) [#615](https://github.com/buttonmen-dev/buttonmen/issues/615) | shadowshade's sandbox for player and button stats | 2017-05-15 | [stats](http://stats.dev.buttonweavers.com/) 54.237.129.212 | - | - |
 
-Names for dev sites that aren't currently in use: blip
+Names for dev sites that aren't currently in use: (none at the moment)
