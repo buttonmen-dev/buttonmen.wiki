@@ -6,10 +6,9 @@ This page lists all dev sites which are currently active for testing.
 | [#2130](https://github.com/buttonmen-dev/buttonmen/issues/2130) | Added Steven Universe set | 2017-05-05 | [steven-universe](http://steven-universe.dev.buttonweavers.com/) 54.224.217.1 | assess current status | Jota |
 | [#2210](https://github.com/buttonmen-dev/buttonmen/issues/2210) | Added Rush skill, take 3 | 2017-05-18 | [fleeting](http://fleeting.dev.buttonweavers.com/) 54.237.174.44 | code deconflict/replay testing | shadowshade, glassonion |
 | [#2103](https://github.com/buttonmen-dev/buttonmen/pull/2103) | Added logic to consider poison dice in the calculation of the "can still win" condition | 2017-08-13 | [momentary](http://momentary.dev.buttonweavers.com/) 54.224.87.125 | playtest | playtesters |
-| [#2244](https://github.com/buttonmen-dev/buttonmen/pull/2244) | Added third-party creator to game page | 2017-08-19 | [blip](http://blip.dev.buttonweavers.com/) 54.221.87.113 | playtest | playtesters |
 | [#2248](https://github.com/buttonmen-dev/buttonmen/pull/2248) | Added UI changes for third-party game creation | 2017-08-28 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 54.162.78.2 | playtest | playtesters |
 | [#2250](https://github.com/buttonmen-dev/buttonmen/pull/2250) | UI for setting chat privacy within a game | 2017-08-31 | [temporary](http://temporary.dev.buttonweavers.com/) 54.167.228.183 | playtest | playtesters |
 | [#2252](https://github.com/buttonmen-dev/buttonmen/pull/2252) | Add an action_log entry at game creation time | 2017-09-01 | [transient](http://transient.dev.buttonweavers.com/) 54.92.148.192 | playtest | playtesters |
 | [#614](https://github.com/buttonmen-dev/buttonmen/issues/614) [#615](https://github.com/buttonmen-dev/buttonmen/issues/615) | shadowshade's sandbox for player and button stats | 2017-05-15 | [stats](http://stats.dev.buttonweavers.com/) 54.237.129.212 | - | - |
 
-Names for dev sites that aren't currently in use: none
+Names for dev sites that aren't currently in use: blip
