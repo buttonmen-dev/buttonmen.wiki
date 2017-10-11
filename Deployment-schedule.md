@@ -4,7 +4,7 @@ The rest of this page describes the deployment and merge schedule.
 
 # What's happening now?
 
-* As of 2017-10-02, we are in a merge freeze to validate the October release.
+* As of 2017-10-04, we are in a period of open development in preparation for the November release.
 
 # Overall schedule
 
@@ -153,3 +153,5 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2017-08-04: start of dev period
     * 2017-09-21: merge freeze
     * 2017-10-02: code pushed to prod
+* 2017-11 release: [#2267](https://github.com/buttonmen-dev/buttonmen/issues/2267)
+    * 2017-10-04: start of dev period
