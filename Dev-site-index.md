@@ -4,7 +4,6 @@ This page lists all dev sites which are currently active for testing.
 | :---: | --- | --- | --- | --- | --- |
 | [#2187](https://github.com/buttonmen-dev/buttonmen/issues/2187) | Added new set "The Core" | 2017-05-01 | [kickstarter](http://kickstarter.dev.buttonweavers.com/) 54.80.3.173 | playtest | playtesters |
 | [#2274](https://github.com/buttonmen-dev/buttonmen/pull/2274) | Added forum markup to link to other forum threads | 2017-10-29 | [blip](http://blip.dev.buttonweavers.com/) 54.166.151.254 | playtest | playtesters |
-| [#2310](https://github.com/buttonmen-dev/buttonmen/pull/2310) | Added logic to consider stinger dice in fire attack guidance | 2017-12-30 | [temporary](http://temporary.dev.buttonweavers.com/) 54.224.152.182 | playtest | playtesters |
 | [#614](https://github.com/buttonmen-dev/buttonmen/issues/614) [#615](https://github.com/buttonmen-dev/buttonmen/issues/615) | shadowshade's sandbox for player and button stats | 2017-05-15 | [stats](http://stats.dev.buttonweavers.com/) 54.237.129.212 | - | - |
 
-Names for dev sites that aren't currently in use: transient, ephemeral, fleeting, momentary
+Names for dev sites that aren't currently in use: transient, ephemeral, fleeting, momentary, temporary
