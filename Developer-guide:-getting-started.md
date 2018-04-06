@@ -7,14 +7,21 @@ See https://github.com/buttonmen-dev/buttonmen/wiki/Developer-guide:-architectur
 ## Get some accounts
 
 1. Sign up for a github account at: <https://github.com/signup>
-2. Sign up for a Jenkins account by either opening a ticket in [the BW issue tracker](https://github.com/buttonmen-dev/buttonmen/issues) or asking for one on IRC.
-3. Ask to be subscribed to the mailing list `buttonmen-committers@keyfitz.org`
+2. Ask to be subscribed to the mailing list `buttonmen-committers@keyfitz.org`
 
 ## Fork a repository
 
 1. Login to github
 2. Browse to the main buttonmen repository: <https://github.com/buttonmen-dev/buttonmen>
 3. Click the "Fork" button, and follow the instructions.  For convenience, name your primary fork "buttonmen" also, so it will show up at: https://github.com/$yourusername/buttonmen
+
+## Setup CircleCI to test your github changes
+
+1. Browse to https://circleci.com/signup/
+2. Click "Sign Up with GitHub"
+3. Sign in with your github account and follow the prompts
+
+Note that this does give CircleCI OAuth access to your github account.  You can browse to https://github.com/settings/security at any time to see what has been done with the access.  Let us know if you have concerns about this and would rather not do it. 
 
 ## Setup your git development environment
 
