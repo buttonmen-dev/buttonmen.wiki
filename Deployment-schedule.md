@@ -2,10 +2,6 @@ Since September 2014, we have been following a calendar for deployment in which 
 
 The rest of this page describes the deployment and merge schedule.
 
-# What's happening now?
-
-* As of 2017-10-04, we are in a period of open development in preparation for the November release.
-
 # Overall schedule
 
 On day 2 of each month, we push new code to prod.  To support that schedule, we test changes on individual per-change dev sites.  During the first half of the month, any changes which are approved by one person other than the original committer, and not vetoed by anyone after a period of a few days, are merged into master.  Around the middle of each month, we stop accepting new merges to master.  At that point, we push from master to the staging site, and in the latter half of each month, we look for regressions on staging and prepare for the release.
@@ -169,3 +165,6 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2018-01-09: start of dev period
     * 2018-04-??: merge freeze
     * 2018-04-15: code pushed to prod
+* 2018-06 release: [#2371](https://github.com/buttonmen-dev/buttonmen/issues/2371)
+    * 2018-04-17: start of dev period
+    * 2018-06-24: merge freeze
