@@ -5,6 +5,7 @@
 * [[Architecture|developer guide: architecture]]
 * [[How to set up a workspace|developer guide: setting up a workspace]]
 * [[Setting up a WAMP stack|developer guide: setting up a WAMP stack]]
+* [[Disabling magic quotes]]
 
 ## Coding
 * [[Coding style|developer guide: coding style]]
