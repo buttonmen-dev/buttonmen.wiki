@@ -6,7 +6,7 @@
 * Fix unit tests for BMBtnSkillRandomBMMixed
 * Work out where the skill will be hooked in BMGame. If there is no code there yet to handle die hooks, add it. Add all these hooks to $BMSkill\*->hooked_methods
 * For each hooked method, implement the desired behaviour, updating the &$args (which are passed by reference) as necessary in BMGame, and add appropriate unit tests to BMSkill\*Test. It may be possible to copy this code from other BMSkill\*s that share the same behaviour.
-* Define the execution order of skill relative to other skills in BMSkill->skill_order_array(), update notes/updates/List_of_die_hooks_and_skills.txt, and add unit tests to BMSkillTest.php if necessary. 
+* Define the execution order of skill relative to other skills in BMSkill->skill_order_array(), update notes/engine/List_of_die_hooks_and_skills.txt, and add unit tests to BMSkillTest.php if necessary. 
 * Add the skill description to BMSkill\*->get_description() and responderTest.php
 * Add descriptions of skill interactions to BMSkill\*->get_interaction_descriptions() and responderTest.php
 * If the skill affects win determination, then specify this in BMSkill\*->prevents_win_determination()
