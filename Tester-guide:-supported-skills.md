@@ -34,13 +34,14 @@ Currently, we support these skills (see below for explanations, ordered alphabet
 * ? : Mood Swing
 * / : Option
 * % : Radioactive
+* \# : Rush
 * ! : Turbo
 * ` : Warrior
 * ^ : Time and Space
 
 
 Coming soon:
-* \# : Rush
+* J : Jolt
 
 
 As a hint, if you start up a game and your view of the game is showing die recipes that don't agree with the button, then you're probably dealing with unsupported skills. 
@@ -72,6 +73,9 @@ Skill explanations:
 
 * f : Focus - If you do not have the initiative at the start of a round you may reduce the values showing on one or more of your Focus Dice. You may only do this if it results in your gaining the initiative. If your opponent has Focus Dice, they may now do the same, and each player may respond by turning down one or more Focus Dice until no further moves are legal, or until one player allows the other to take the first turn. IMPORTANT: If you go first, any Focus Dice you have reduced may not be used as part of your first attack. (The second player has no such restriction.)  
     - Dice with both Chance and Focus skills may choose either skill to gain initiative.  
+
+* J : Jolt - If a Jolt Die participates in an attack, then the player will take another turn and the Jolt die loses the Jolt skill. If a Jolt die is captured, then the player who captured it takes another turn.
+    - If a die with both the Jolt and TimeAndSpace skills rerolls to an odd number, it still only gives one extra turn.
 
 * k : Konstant - These dice do not reroll after an attack; they keep their current value. Konstant Dice can not Power Attack, and cannot perform a Skill Attack by themselves, but they can add OR subtract their value in a multi-dice Skill Attack.  
     - Dice with both Chance and Konstant skills always retain their current value.
@@ -132,6 +136,7 @@ Skill explanations:
     - Dice with both Shadow and Stinger skills can singly attack with any value from the min to the max of the die (making a shadow attack against a die whose value is greater than or equal to their own, or a skill attack against a die whose value is lower than or equal to their own).
 
 * ^ : Time and Space - If a Time and Space Die participates in an attack and rerolls an odd number, then the player will take another turn. If multiple Time and Space dice are rerolled and show odd, only one extra turn is given per reroll.
+    - If a die with both the Jolt and TimeAndSpace skills rerolls to an odd number, it still only gives one extra turn.
 
 * t : Trip - These dice can also make Trip Attacks. To make a Trip Attack, choose any one opposing die as the Target. Roll both the Trip Die and the Target, then compare the numbers they show. If the Trip Die now shows an equal or greater number than the Target, the Target is captured. Otherwise, the attack merely has the effect of re-rolling both dice. A Trip Attack is illegal if it has no chance of capturing (this is possible in the case of a Trip-1 attacking a Twin Die). IMPORTANT: Trip Dice do not count for determining who goes first.  
     - Dice with both Queer and Trip skills always determine their success or failure at Trip Attacking via a Power Attack.  
