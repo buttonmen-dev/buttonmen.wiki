@@ -7,5 +7,6 @@ This page lists all dev sites which are currently active for testing.
 | [#1924](https://github.com/buttonmen-dev/buttonmen/issues/1924) | Adding a help link | 2018-09-03 | [helplink](http://helplink.dev.buttonweavers.com/) 54.80.141.90 | playtesting | - |
 | [#2398](https://github.com/buttonmen-dev/buttonmen/issues/2398) | Upgrade buttonmen to PHP 7.0 and Ubuntu 16.04 | 2018-10-17 | [xenial](http://xenial.dev.buttonweavers.com/) 54.159.124.54 | playtesting | - |
 | [#2409](https://github.com/buttonmen-dev/buttonmen/issues/2409) | Testing the GWAR fan button set | 2018-10-25 | [gwar](http://gwar.dev.buttonweavers.com/) 54.224.17.168 | playtesting | - |
+| [#2434](https://github.com/buttonmen-dev/buttonmen/issues/2434) | Sort top-level array arguments at API ingest time | 2019-03-02 | [blip](http://blip.dev.buttonweavers.com/) 34.224.26.217 | playtesting | - |
 
-Names for dev sites that aren't currently in use: blip, ephemeral, transient, momentary, temporary
+Names for dev sites that aren't currently in use: ephemeral, transient, momentary, temporary
