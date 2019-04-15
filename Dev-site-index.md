@@ -6,5 +6,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2368](https://github.com/buttonmen-dev/buttonmen/issues/2368) | Added Peloton set (first draft) | 2018-07-20 | [peloton](http://peloton.dev.buttonweavers.com/) 54.80.94.36 | playtesting | - |
 | [#1924](https://github.com/buttonmen-dev/buttonmen/issues/1924) | Adding a help link | 2018-09-03 | [helplink](http://helplink.dev.buttonweavers.com/) 54.80.141.90 | playtesting | - |
 | [#2409](https://github.com/buttonmen-dev/buttonmen/issues/2409) | Testing the GWAR fan button set | 2019-04-09 | [gwar](http://gwar.dev.buttonweavers.com/) 54.160.185.88 | playtesting | - |
+| [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2019-04-15 | [transient](http://transient.dev.buttonweavers.com/) 3.94.115.188 | playtesting | - |
 
-Names for dev sites that aren't currently in use: transient, momentary, temporary, blip, ephemeral
+Names for dev sites that aren't currently in use: momentary, temporary, blip, ephemeral
