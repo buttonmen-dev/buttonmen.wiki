@@ -187,3 +187,4 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2019-03-15: code pushed to prod
 * 2019-05 release: [#2456](https://github.com/buttonmen-dev/buttonmen/issues/2456)
     * 2019-03-17: start of dev period
+    * 2019-05-12: merge freeze
