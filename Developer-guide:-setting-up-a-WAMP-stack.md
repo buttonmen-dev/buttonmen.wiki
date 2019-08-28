@@ -249,6 +249,11 @@ DocumentRoot "C:\Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\src"
 <Directory "C:\Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\src">
 ```
 
+To get the redirection from /ui/responder to /ui/responder.php, the MultiViews needs to be enabled explicitly. Change the line that says "Options All" to
+```
+Options All MultiViews
+```
+
 To allow QUnit tests to run later, you will also need the following line somewhere in the httpd.conf file:
 Alias /test-ui "Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\test\src\ui"
 
