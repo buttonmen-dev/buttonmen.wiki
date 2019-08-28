@@ -255,7 +255,9 @@ Options All MultiViews
 ```
 
 To allow QUnit tests to run later, you will also need the following line somewhere in the httpd.conf file:
+```
 Alias /test-ui "Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\test\src\ui"
+```
 
 Once you make those changes, save and close httpd.conf. You should be done with that file.
 
