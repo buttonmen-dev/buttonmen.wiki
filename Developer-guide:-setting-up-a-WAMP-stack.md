@@ -249,7 +249,7 @@ DocumentRoot "C:\Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\src"
 <Directory "C:\Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\src">
 ```
 
-To get the redirection from /ui/responder to /ui/responder.php, the MultiViews needs to be enabled explicitly. Change the line that says "Options All" to
+To get the redirection from /ui/responder to /ui/responder.php, MultiViews needs to be enabled explicitly. Change the line that says "Options All" to
 ```
 Options All MultiViews
 ```
