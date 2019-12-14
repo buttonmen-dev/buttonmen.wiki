@@ -8,5 +8,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2019-04-15 | [transient](http://transient.dev.buttonweavers.com/) 3.94.115.188 | playtesting | - |
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2019-11-24 | [customrecipe](http://customrecipe.dev.buttonweavers.com/) 3.87.152.169 | playtesting | - |
 | [#2478](https://github.com/buttonmen-dev/buttonmen/issues/2478) | Added Jolene | 2019-10-20 | [momentary](http://momentary.dev.buttonweavers.com/) 3.84.227.179 | playtesting | - |
+| [#2509](https://github.com/buttonmen-dev/buttonmen/issues/2509) | Add password reset interface and API | 2019-12-14 | [temporary](http://temporary.dev.buttonweavers.com/) 34.228.186.22 | playtesting | - |
 
-Names for dev sites that aren't currently in use: temporary, blip, ephemeral
+Names for dev sites that aren't currently in use: blip, ephemeral
