@@ -193,3 +193,6 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
     * 2019-05-16: start of dev period
     * 2019-08-21: merge freeze
     * 2019-10-05: code pushed to prod
+* 2020-02 release: [#2526](https://github.com/buttonmen-dev/buttonmen/issues/2526)
+    * I'm going to stop tracking "start of dev period" (aka "end of merge freeze"), because it's not useful
+    * 2020-02-04: merge freeze
