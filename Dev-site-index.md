@@ -7,5 +7,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2019-04-15 | [transient](http://transient.dev.buttonweavers.com/) 3.94.115.188 | playtesting | - |
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2020-01-08 | [customrecipe](http://customrecipe.dev.buttonweavers.com/) 3.88.104.122 | playtesting | - |
 | [#2519](https://github.com/buttonmen-dev/buttonmen/issues/2519) | Add 2020 Fanatics | 2020-01-26 | [fanatics](http://fanatics.dev.buttonweavers.com/) 3.80.183.255 | playtesting | - |
+| [#2534](https://github.com/buttonmen-dev/buttonmen/issues/2534) | Added FAQ text | 2020-02-11 | [blip](http://blip.dev.buttonweavers.com/) 54.89.147.252 | playtesting | - |
 
-Names for dev sites that aren't currently in use: blip, ephemeral, momentary, temporary
+Names for dev sites that aren't currently in use: ephemeral, momentary, temporary
