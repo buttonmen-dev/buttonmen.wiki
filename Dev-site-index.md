@@ -6,7 +6,7 @@ This page lists all dev sites which are currently active for testing.
 | [#2409](https://github.com/buttonmen-dev/buttonmen/issues/2409) | Testing the GWAR fan button set | 2019-04-09 | [gwar](http://gwar.dev.buttonweavers.com/) 54.160.185.88 | playtesting | - |
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2019-04-15 | [transient](http://transient.dev.buttonweavers.com/) 3.94.115.188 | playtesting | - |
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2020-01-08 | [customrecipe](http://customrecipe.dev.buttonweavers.com/) 3.88.104.122 | playtesting | - |
-| [#2131](https://github.com/buttonmen-dev/buttonmen/issues/2131) | Tournaments | 2020-02-11 | [tournaments](http://tournaments.dev.buttonweavers.com/) 3.81.41.136 | playtesting | - |
+| [#2131](https://github.com/buttonmen-dev/buttonmen/issues/2131) | Tournaments | 2020-02-11 | [tournaments](http://tournaments.dev.buttonweavers.com/) 35.153.202.212 | playtesting | - |
 | [#2531](https://github.com/buttonmen-dev/buttonmen/issues/2531) | Add LotFR flavour text and support accents in flavour text | 2020-02-11 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 54.145.47.176 | playtesting | - |
 
 Names for dev sites that aren't currently in use: momentary, temporary, blip
