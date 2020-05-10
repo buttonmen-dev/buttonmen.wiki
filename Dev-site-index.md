@@ -8,5 +8,7 @@ This page lists all dev sites which are currently active for testing.
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2020-01-08 | [customrecipe](http://customrecipe.dev.buttonweavers.com/) 3.88.104.122 | playtesting | - |
 | [#2131](https://github.com/buttonmen-dev/buttonmen/issues/2131) | Tournaments | 2020-02-11 | [tournaments](http://tournaments.dev.buttonweavers.com/) 35.153.202.212 | playtesting | - |
 | [#2531](https://github.com/buttonmen-dev/buttonmen/issues/2531) | Add LotFR flavour text and support accents in flavour text | 2020-04-18 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 54.91.44.98 | playtesting | - |
+| [#2549](https://github.com/buttonmen-dev/buttonmen/issues/2549) | Added more flavour text | 2020-05-10 | [momentary](http://momentary.dev.buttonweavers.com/) 54.196.226.138 | playtesting | - |
 
-Names for dev sites that aren't currently in use: momentary, temporary, blip
+Names for dev sites that aren't currently in use: temporary, blip
+
