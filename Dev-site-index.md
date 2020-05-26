@@ -8,7 +8,7 @@ This page lists all dev sites which are currently active for testing.
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2020-01-08 | [customrecipe](http://customrecipe.dev.buttonweavers.com/) 3.88.104.122 | playtesting | - |
 | [#2131](https://github.com/buttonmen-dev/buttonmen/issues/2131) | Tournaments | 2020-02-11 | [tournaments](http://tournaments.dev.buttonweavers.com/) 35.153.202.212 | playtesting | - |
 | [#2531](https://github.com/buttonmen-dev/buttonmen/issues/2531) | Add LotFR flavour text and support accents in flavour text | 2020-05-26 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 3.235.98.184 | playtesting | - |
-| [#2549](https://github.com/buttonmen-dev/buttonmen/issues/2549) | Added more flavour text | 2020-05-10 | [momentary](http://momentary.dev.buttonweavers.com/) 54.196.226.138 | playtesting | - |
+| [#2549](https://github.com/buttonmen-dev/buttonmen/issues/2549) | Added more flavour text | 2020-05-26 | [momentary](http://momentary.dev.buttonweavers.com/) 18.204.44.255 | playtesting | - |
 | [#2541](https://github.com/buttonmen-dev/buttonmen/issues/2541) | Added images for Free Radicals buttons | 2020-05-10 | [temporary](http://temporary.dev.buttonweavers.com/) 54.144.80.10 | playtesting | - |
 
 Names for dev sites that aren't currently in use: blip
