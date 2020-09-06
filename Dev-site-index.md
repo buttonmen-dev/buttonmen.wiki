@@ -10,6 +10,7 @@ This page lists all dev sites which are currently active for testing.
 | [#2573](https://github.com/buttonmen-dev/buttonmen/issues/2573) | Added shield symbol to warrior dice when they are active | 2020-06-29 | [blip](http://blip.dev.buttonweavers.com/) 3.218.250.40 | playtesting | - |
 | [#2603](https://github.com/buttonmen-dev/buttonmen/issues/2603) | Added images for Chicago Crew | 2020-09-05 | [momentary](http://momentary.dev.buttonweavers.com/) 34.201.7.136 | playtesting | - |
 | [#2583](https://github.com/buttonmen-dev/buttonmen/issues/2583) | Added functionality to cancel third-party games if you are the creator | 2020-09-05 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 3.227.255.249 | playtesting | - |
+| [#2580](https://github.com/buttonmen-dev/buttonmen/issues/2580) | Added skills description page | 2020-09-05 | [temporary](http://temporary.dev.buttonweavers.com/) 34.201.17.214 | playtesting | - |
 
-Names for dev sites that aren't currently in use: temporary
+Names for dev sites that aren't currently in use: -
 
