@@ -11,7 +11,7 @@ This page lists all dev sites which are currently active for testing.
 | [#2583](https://github.com/buttonmen-dev/buttonmen/issues/2583) | Added functionality to cancel third-party games if you are the creator | 2020-09-05 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 3.227.255.249 | playtesting | - |
 | [#2580](https://github.com/buttonmen-dev/buttonmen/issues/2580) | Added skills description page | 2020-09-05 | [temporary](http://temporary.dev.buttonweavers.com/) 34.201.17.214 | playtesting | - |
 | [#2578](https://github.com/buttonmen-dev/buttonmen/issues/2578) | Added button art for Blademasters | 2020-09-05 | [fleeting](http://fleeting.dev.buttonweavers.com/) 3.237.233.92 | playtesting | - |
+| [#2585](https://github.com/buttonmen-dev/buttonmen/issues/2585) | Fixed naming of Order of Dolls button set, added button images | 2020-09-05 | [momentary](http://momentary.dev.buttonweavers.com/) 3.237.234.175 | playtesting | - |
 
-
-Names for dev sites that aren't currently in use: makeshift, stopgap, momentary
+Names for dev sites that aren't currently in use: makeshift, stopgap
 
