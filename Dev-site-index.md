@@ -13,6 +13,7 @@ This page lists all dev sites which are currently active for testing.
 | [#2578](https://github.com/buttonmen-dev/buttonmen/issues/2578) | Added button art for Blademasters | 2020-09-05 | [fleeting](http://fleeting.dev.buttonweavers.com/) 3.237.233.92 | playtesting | - |
 | [#2585](https://github.com/buttonmen-dev/buttonmen/issues/2585) | Fixed naming of Order of Dolls button set, added button images | 2020-09-05 | [momentary](http://momentary.dev.buttonweavers.com/) 3.237.234.175 | playtesting | - |
 | [#2584](https://github.com/buttonmen-dev/buttonmen/issues/2584) | Made Largo playable, and fixed recipe | 2020-09-06 | [makeshift](http://makeshift.dev.buttonweavers.com/) 18.209.237.13 | playtesting | - |
+| [#2579](https://github.com/buttonmen-dev/buttonmen/issues/2579) | Added button name to compact mode | 2020-09-06 | [stopgap](http://stopgap.dev.buttonweavers.com/) 52.3.225.79 | playtesting | - |
 
-Names for dev sites that aren't currently in use: stopgap
+Names for dev sites that aren't currently in use: -
 
