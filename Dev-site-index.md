@@ -13,5 +13,5 @@ This page lists all dev sites which are currently active for testing.
 | [#2578](https://github.com/buttonmen-dev/buttonmen/issues/2578) | Added button art for Blademasters | 2020-09-05 | [fleeting](http://fleeting.dev.buttonweavers.com/) 3.237.233.92 | playtesting | - |
 
 
-Names for dev sites that aren't currently in use: makeshift, stopgap, fleeting, momentary
+Names for dev sites that aren't currently in use: makeshift, stopgap, momentary
 
