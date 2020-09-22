@@ -203,3 +203,5 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2020-08 release: [#2577](https://github.com/buttonmen-dev/buttonmen/issues/2577)
     * 2020-08-10: merge freeze
     * 2020-08-17: code pushed to prod
+* 2020-09 release: [#2621](https://github.com/buttonmen-dev/buttonmen/issues/2621)
+    * 2020-09-21: merge freeze
