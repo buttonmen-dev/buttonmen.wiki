@@ -7,6 +7,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2019-04-15 | [transient](http://transient.dev.buttonweavers.com/) 3.94.115.188 | playtesting | - |
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2020-09-09 | [customrecipe](http://customrecipe.dev.buttonweavers.com/) 100.27.6.85 | playtesting | - |
 | [#2131](https://github.com/buttonmen-dev/buttonmen/issues/2131) | Tournaments | 2020-02-11 | [tournaments](http://tournaments.dev.buttonweavers.com/) 35.153.202.212 | playtesting | - |
-| [#2583](https://github.com/buttonmen-dev/buttonmen/issues/2583) | Added functionality to cancel third-party games if you are the creator | 2020-09-05 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 3.227.255.249 | playtesting | - |
+| [#2583](https://github.com/buttonmen-dev/buttonmen/issues/2583) | Added functionality to cancel third-party games if you are the creator | 2020-09-05 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 54.160.1.17 | playtesting | - |
 
 Names for dev sites that aren't currently in use: stopgap, makeshift, fleeting, momentary, blip, temporary
