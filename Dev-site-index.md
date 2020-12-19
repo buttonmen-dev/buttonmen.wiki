@@ -8,5 +8,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2020-09-09 | [customrecipe](http://customrecipe.dev.buttonweavers.com/) 100.27.6.85 | playtesting | - |
 | [#2131](https://github.com/buttonmen-dev/buttonmen/issues/2131) | Tournaments | 2020-02-11 | [tournaments](http://tournaments.dev.buttonweavers.com/) 35.153.202.212 | playtesting | - |
 | [#2646](https://github.com/buttonmen-dev/buttonmen/issues/2646) | Visually indicate that die is irrelevant for initiative | 2020-11-09 | [momentary](http://momentary.dev.buttonweavers.com/) 3.222.207.59 | playtesting | - |
+| [#2666](https://github.com/buttonmen-dev/buttonmen/issues/2666) | Added Corpo World set | 2020-12-19 | [temporary](http://temporary.dev.buttonweavers.com/) 3.230.150.220 | playtesting | - |
 
-Names for dev sites that aren't currently in use: temporary, ephemeral, stopgap, makeshift, fleeting, blip
+Names for dev sites that aren't currently in use: ephemeral, stopgap, makeshift, fleeting, blip
