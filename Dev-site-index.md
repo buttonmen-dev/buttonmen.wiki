@@ -11,5 +11,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2666](https://github.com/buttonmen-dev/buttonmen/issues/2666) | Added Corpo World set | 2020-12-19 | [temporary](http://temporary.dev.buttonweavers.com/) 3.230.150.220 | playtesting | - |
 | [#2655](https://github.com/buttonmen-dev/buttonmen/issues/2655) | Made selected button persistent on filter change | 2020-12-20 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 3.228.5.174 | playtesting | - |
 | [#2651](https://github.com/buttonmen-dev/buttonmen/issues/2651) | Changed warning message when not changing an empty chat message | 2020-12-21 | [stopgap](http://stopgap.dev.buttonweavers.com/) 35.175.125.222 | playtesting | - |
+| [#2649](https://github.com/buttonmen-dev/buttonmen/issues/2649) | Removed "Forum thread: " text from forum links and updated help | 2020-12-21 | [makeshift](http://makeshift.dev.buttonweavers.com/) 18.209.210.1 | playtesting | - |
 
-Names for dev sites that aren't currently in use: makeshift, fleeting, blip
+Names for dev sites that aren't currently in use: fleeting, blip
