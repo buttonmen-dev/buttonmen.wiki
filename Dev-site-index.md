@@ -11,6 +11,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2655](https://github.com/buttonmen-dev/buttonmen/issues/2655) | Made selected button persistent on filter change | 2020-12-20 | [ephemeral](http://ephemeral.dev.buttonweavers.com/) 3.228.5.174 | playtesting | - |
 | [#2649](https://github.com/buttonmen-dev/buttonmen/issues/2649) | Removed "Forum thread: " text from forum links and updated help | 2020-12-21 | [makeshift](http://makeshift.dev.buttonweavers.com/) 18.209.210.1 | playtesting | - |
 | [#2644](https://github.com/buttonmen-dev/buttonmen/issues/2644) | Updated password reset text re unvalidated email address | 2020-12-21 | [fleeting](http://fleeting.dev.buttonweavers.com/) 34.236.242.81 | playtesting | - |
-| N/A | working on SSL support for [#224](https://github.com/buttonmen-dev/buttonmen/issues/224) | 2020-12-28 | [blip](http://blip.dev.buttonweavers.com/) development | cgolubi1 |
+| N/A | working on SSL support for [#224](https://github.com/buttonmen-dev/buttonmen/issues/224) | 2020-12-28 | [blip](http://blip.dev.buttonweavers.com/) 3.237.78.91 | development | cgolubi1 |
 
 Names for dev sites that aren't currently in use: stopgap, momentary
