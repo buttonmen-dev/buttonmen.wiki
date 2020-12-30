@@ -256,7 +256,7 @@ Options All MultiViews
 
 To reinitialise databases via the deploy/amp/database_initialise.php script, you'll need
 ```
-Alias /test-ui "Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\deploy\amp"
+Alias /amp "Users\Fog\Desktop\buttonmen online alpha\git\buttonmen\deploy\amp"
 ```
 
 To allow QUnit tests to run later, you will also need the following line somewhere in the httpd.conf file:
