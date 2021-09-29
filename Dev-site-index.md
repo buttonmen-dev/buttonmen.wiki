@@ -8,5 +8,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2131](https://github.com/buttonmen-dev/buttonmen/issues/2131) | Tournaments | 2020-02-11 | [tournaments](http://tournaments.dev.buttonweavers.com/) | playtesting | - |
 | [#2666](https://github.com/buttonmen-dev/buttonmen/issues/2666) | Added Corpo World set | 2020-12-19 | [temporary](http://temporary.dev.buttonweavers.com/) | playtesting | - |
 | [#2758](https://github.com/buttonmen-dev/buttonmen/issues/2758) | Check whether site allows CustomBM as the first step of are_custom_recipes_valid() | 2021-09-11 | [fleeting](http://fleeting.dev.buttonweavers.com/) | playtesting | - |
+| [#2706](https://github.com/buttonmen-dev/buttonmen/issues/2706) | Add 2021 fanatics | 2021-09-28 | [fanatics](https://fanatics.dev.buttonweavers.com/) | playtesting | - |
 
 Names for dev sites that aren't currently in use: blip, momentary, makeshift, stopgap, transient, ephemeral
