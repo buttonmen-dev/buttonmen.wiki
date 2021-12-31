@@ -215,3 +215,5 @@ Various tickets contain a full log of pushes to sites --- [dev](https://github.c
 * 2021-09 release: [#2733](https://github.com/buttonmen-dev/buttonmen/issues/2733)
     * 2021-09-06: merge freeze
     * 2021-09-11: code pushed to prod
+* [#2786](https://github.com/buttonmen-dev/buttonmen/issues/2786) - deployments to staging
+* [#700](https://github.com/buttonmen-dev/buttonmen/issues/700) - deployments to production
