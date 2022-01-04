@@ -6,10 +6,9 @@ This page lists all dev sites which are currently active for testing.
 | [#2409](https://github.com/buttonmen-dev/buttonmen/issues/2409) | Testing the GWAR fan button set | 2019-04-09 | [gwar](http://gwar.dev.buttonweavers.com/) | playtesting | - |
 | [#2389](https://github.com/buttonmen-dev/buttonmen/issues/2389) | Allow custom recipes to be used | 2020-09-09 | [customrecipe](http://customrecipe.dev.buttonweavers.com/) | playtesting | - |
 | [#2131](https://github.com/buttonmen-dev/buttonmen/issues/2131) | Tournaments | 2020-02-11 | [tournaments](http://tournaments.dev.buttonweavers.com/) | playtesting | - |
-| [#2666](https://github.com/buttonmen-dev/buttonmen/issues/2666) | Added Corpo World set | 2020-12-19 | [temporary](http://temporary.dev.buttonweavers.com/) | playtesting | - |
 | [#2706](https://github.com/buttonmen-dev/buttonmen/issues/2706) | Add 2021 fanatics | 2021-09-28 | [fanatics](https://fanatics.dev.buttonweavers.com/) | playtesting | - |
 | [#2722](https://github.com/buttonmen-dev/buttonmen/issues/2722) | Added Wildcard | 2022-01-02 | [stopgap](https://stopgap.dev.buttonweavers.com/) | playtesting | - |
 
-Names for dev sites that aren't currently in use: transient, ephemeral, momentary, blip, makeshift, fleeting
+Names for dev sites that aren't currently in use: transient, ephemeral, momentary, blip, makeshift, fleeting, temporary
 
 
