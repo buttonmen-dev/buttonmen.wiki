@@ -9,7 +9,8 @@ This page lists all dev sites which are currently active for testing.
 | [#2706](https://github.com/buttonmen-dev/buttonmen/issues/2706) | Add 2021 fanatics | 2021-09-28 | [fanatics](https://fanatics.dev.buttonweavers.com/) | playtesting | - |
 | [#2722](https://github.com/buttonmen-dev/buttonmen/issues/2722) | Added Wildcard | 2022-01-02 | [stopgap](https://stopgap.dev.buttonweavers.com/) | playtesting | - |
 | [#2773](https://github.com/buttonmen-dev/buttonmen/issues/2773) | Re-enabled button recipes with zero-option dice | 2022-01-15 | [ephemeral](https://ephemeral.dev.buttonweavers.com/) | playtesting | - |
+| [#2822](https://github.com/buttonmen-dev/buttonmen/issues/2822) | Updated broken links, part two (including removing old help page) | 2022-01-19 | [momentary](https://momentary.dev.buttonweavers.com/) | playtesting | - |
 
-Names for dev sites that aren't currently in use: momentary, blip, makeshift, fleeting, temporary, transient
+Names for dev sites that aren't currently in use: blip, makeshift, fleeting, temporary, transient
 
 
