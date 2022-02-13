@@ -8,7 +8,8 @@ This page lists all dev sites which are currently active for testing.
 | [#2706](https://github.com/buttonmen-dev/buttonmen/issues/2706) | Add 2021 fanatics | 2021-09-28 | [fanatics](https://fanatics.dev.buttonweavers.com/) | playtesting | - |
 | [#2722](https://github.com/buttonmen-dev/buttonmen/issues/2722) | Added Wildcard | 2022-01-02 | [stopgap](https://stopgap.dev.buttonweavers.com/) | playtesting | - |
 | [#2835](https://github.com/buttonmen-dev/buttonmen/issues/2835) | Added Durer Rawg set | 2022-02-12 | [blip](https://blip.dev.buttonweavers.com/) | playtesting | - |
+| [#2837](https://github.com/buttonmen-dev/buttonmen/issues/2837) | Filled in tutorial page | 2022-02-12 | [makeshift](https://makeshift.dev.buttonweavers.com/) | playtesting | - |
 
-Names for dev sites that aren't currently in use: makeshift, fleeting, temporary, transient, momentary, ephemeral
+Names for dev sites that aren't currently in use: fleeting, temporary, transient, momentary, ephemeral
 
 
