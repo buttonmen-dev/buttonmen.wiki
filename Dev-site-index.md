@@ -10,7 +10,8 @@ This page lists all dev sites which are currently active for testing.
 | [#2835](https://github.com/buttonmen-dev/buttonmen/issues/2835) | Added Durer Rawg set | 2022-02-12 | [blip](https://blip.dev.buttonweavers.com/) | playtesting | - |
 | [#2837](https://github.com/buttonmen-dev/buttonmen/issues/2837) | Filled in tutorial page | 2022-02-12 | [makeshift](https://makeshift.dev.buttonweavers.com/) | playtesting | - |
 | [#2838](https://github.com/buttonmen-dev/buttonmen/issues/2838) | Added various flavour texts | 2022-02-12 | [fleeting](https://fleeting.dev.buttonweavers.com/) | playtesting | - |
+| [#2840](https://github.com/buttonmen-dev/buttonmen/issues/2840) | Enable CustomBM on staging | 2022-02-12 | [temporary](https://temporary.dev.buttonweavers.com/) | playtesting | - |
 
-Names for dev sites that aren't currently in use: temporary, transient, momentary, ephemeral
+Names for dev sites that aren't currently in use: transient, momentary, ephemeral
 
 
