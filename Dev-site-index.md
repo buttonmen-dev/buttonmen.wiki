@@ -8,6 +8,5 @@ This page lists all dev sites which are currently active for testing.
 | [#2722](https://github.com/buttonmen-dev/buttonmen/issues/2722) | Added Wildcard | 2022-01-02 | [stopgap](https://stopgap.dev.buttonweavers.com/) | playtesting | - |
 | [#2837](https://github.com/buttonmen-dev/buttonmen/issues/2837) | Filled in tutorial page | 2022-02-12 | [makeshift](https://makeshift.dev.buttonweavers.com/) | playtesting | - |
 | [#2844](https://github.com/buttonmen-dev/buttonmen/issues/2844) | Enable Mad and Mood skills in RandomBM | 2022-02-16 | [transient](https://transient.dev.buttonweavers.com/) | playtesting | - |
-| [#2856](https://github.com/buttonmen-dev/buttonmen/issues/2856) | Changes needed to launch a dev site instance in VPC | 2022-07-04 | [momentary](https://momentary.dev.buttonweavers.com/) | playtesting | - |
 
-Names for dev sites that aren't currently in use: ephemeral, temporary, blip, fleeting
+Names for dev sites that aren't currently in use: ephemeral, temporary, blip, fleeting, momentary
