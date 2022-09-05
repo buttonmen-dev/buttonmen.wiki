@@ -6,5 +6,6 @@ This page lists all dev sites which are currently active for testing.
 | [#2131](https://github.com/buttonmen-dev/buttonmen/issues/2131) | Tournaments | 2020-02-11 | [tournaments](http://tournaments.dev.buttonweavers.com/) | playtesting | - |
 | [#2722](https://github.com/buttonmen-dev/buttonmen/issues/2722) | Added Wildcard | 2022-01-02 | [stopgap](https://stopgap.dev.buttonweavers.com/) | playtesting | - |
 | [#2837](https://github.com/buttonmen-dev/buttonmen/issues/2837) | Filled in tutorial page | 2022-02-12 | [makeshift](https://makeshift.dev.buttonweavers.com/) | playtesting | - |
+| [#2861](https://github.com/buttonmen-dev/buttonmen/issues/2861) | Added flavour texts | 2022-09-05 | [ephemeral](https://ephemeral.dev.buttonweavers.com/) | playtesting | - |
 
-Names for dev sites that aren't currently in use: ephemeral, temporary, blip, fleeting, momentary, transient
+Names for dev sites that aren't currently in use: temporary, blip, fleeting, momentary, transient
