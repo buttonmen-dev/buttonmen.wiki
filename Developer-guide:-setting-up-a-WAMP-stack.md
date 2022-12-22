@@ -14,7 +14,7 @@ Microsoft .NET framework - Windows Communication Foundation HTTP Activation
 
 If you haven't already, download and install a MySQL management client like [HeidiSQL](https://www.heidisql.com/).
 
-Run the [WAMP checker](wampserver.aviatechno.net/files/tools/check_vcredist.exe) to work out which Visual C++ files you need to install before installing WAMPSERVER.
+Run the [WAMP checker](wampserver.aviatechno.net/files/tools/check_vcredist.exe) to work out which Visual C++ files you need to install before installing WAMPSERVER, and then install those files.
 
 Now [install WAMPSERVER](https://www.wampserver.com/en/).
 
