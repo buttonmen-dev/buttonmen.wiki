@@ -18,7 +18,7 @@ Run the [WAMP checker](wampserver.aviatechno.net/files/tools/check_vcredist.exe)
 
 Now [install WAMPSERVER 64-bit](https://www.wampserver.com/en/).
 
-Install extra PHP versions as an [addon](https://sourceforge.net/projects/wampserver/files/WampServer%203/WampServer%203.0.0/Addons/Php/). Recommended is 7.0.29 because this is close to what is currently used on the live site.
+Install extra PHP versions from [here](https://wampserver.aviatechno.net/). Recommended is 7.0.33 because this is close to what is currently used on the live site.
 
 Open your Windows command prompt and enter the following commands:
 ```
