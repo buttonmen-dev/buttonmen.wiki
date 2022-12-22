@@ -20,19 +20,14 @@ Now [install WAMPSERVER 64-bit](https://www.wampserver.com/en/).
 
 Install extra PHP versions from [here](https://wampserver.aviatechno.net/). Recommended is 7.0.33 because this is close to what is currently used on the live site.
 
-Open your Windows command prompt and enter the following commands:
-```
-cd c:\wamp64\bin\php\php7.0.33
-phar.phar.bat
-php go-pear.phar
-PEAR_ENV.reg
-pear channel-discover pear.phpunit.de
-pear channel-discover components.ez.no
-pear channel-discover pear.symfony-project.com
-pear install --alldeps phpunit/PHPUnit
-pear install -f  phpunit/PHPUnit
-pear install phpunit/PHPUnit_SkeletonGenerator
-```
+Add C:\wamp64\bin\php to your Windows Path.
+
+Download PHPUnit 5 from [here](https://phpunit.de/getting-started/phpunit-5.html), move it into the C:\wamp64\bin\php\php7.0.33 folder and rename it to 'phpunit'.
+
+Similarly, download PHPUnit Skeleton Generator from [here](https://github.com/sebastianbergmann/phpunit-skeleton-generator), move it into the C:\wamp64\php\php7.0.33 folder and rename it to 'phpunit-skelgen'.
+
+Install [Git for Windows](https://gitforwindows.org/).
+
 
 . . . continued in Setting up WampServer below
 
