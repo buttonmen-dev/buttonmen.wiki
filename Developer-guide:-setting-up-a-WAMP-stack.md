@@ -16,18 +16,9 @@ If you haven't already, download and install a MySQL management client like [Hei
 
 Run the [WAMP checker](wampserver.aviatechno.net/files/tools/check_vcredist.exe) to work out which Visual C++ files you need to install before installing WAMPSERVER, and then install those files.
 
-Now [install WAMPSERVER](https://www.wampserver.com/en/).
+Now [install WAMPSERVER 64-bit](https://www.wampserver.com/en/).
 
-
-Go to the following link :
-
-http://pear.php.net/go-pear.phar
-
-and save the file to 
-
-c:\wamp\bin\php\php5.4.12
-
-(if this directory does not exist, you need to find the PHP version directory under wamp\bin\php - you'll need to enter the following commands from there)
+Install extra PHP versions as an [addon](https://sourceforge.net/projects/wampserver/files/WampServer%203/WampServer%203.0.0/Addons/Php/). Recommended is 7.0.29 because this is close to what is currently used on the live site.
 
 Open your Windows command prompt and enter the following commands:
 ```
