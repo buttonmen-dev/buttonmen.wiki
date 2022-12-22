@@ -12,16 +12,14 @@ The following Windows feature probably needs to be turned on for all installatio
 
 Microsoft .NET framework - Windows Communication Foundation HTTP Activation 
 
-If you haven't already, download and install SQLyog
-
-http://code.google.com/p/sqlyog/downloads/detail?name=SQLyog-11.3.0-0.x64Community.exe&can=2&q=
-
+If you haven't already, download and install a MySQL management client like [HeidiSQL](https://www.heidisql.com/).
 
 Download and install Visual C++ in order to install WAMPSERVER (64 bits & PHP 5.4) 2.4
 
 http://www.microsoft.com/en-us/download/details.aspx?id=13523
 
-http://www.wampserver.com/en/
+https://www.wampserver.com/en/
+
 
 Go to the following link :
 
