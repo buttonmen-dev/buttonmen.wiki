@@ -22,7 +22,7 @@ Install extra PHP versions from [here](https://wampserver.aviatechno.net/). Reco
 
 Open your Windows command prompt and enter the following commands:
 ```
-cd c:\wamp\bin\php\php7.0.33
+cd c:\wamp64\bin\php\php7.0.33
 phar.phar.bat
 php go-pear.phar
 PEAR_ENV.reg
