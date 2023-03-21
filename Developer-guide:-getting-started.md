@@ -56,4 +56,4 @@ In principle, all you need to run the ButtonWeavers code is any sort of Apache, 
 
 ## Talk to other devs
 
-We hang out on irc.freenode.net channel `#buttonmen`, and there is usually someone there.  If you're getting set up, that's a great place to come by and get debugging help or discuss ideas.
+We hang out on a Discord channel, and there is usually someone there.  If you're getting set up, that's a great place to come by and get debugging help or discuss ideas. Ping one of the developers for an invite link.
