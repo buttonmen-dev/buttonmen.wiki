@@ -4,6 +4,4 @@ These skills existed on the old site (buttonmen.dhs.org), but are not implemente
 * skills to implement for release 1.0 (after beta):
   * plasma ({}) - 11 buttons from old site
   * Socrates
-  * unique (u) - not sure (it's become a button skill on the new site, so it's hard to count)
-  * jolt (J) - 1 button from old site
 
