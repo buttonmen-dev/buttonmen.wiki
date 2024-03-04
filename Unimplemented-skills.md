@@ -6,4 +6,4 @@ These skills existed on the old site (buttonmen.dhs.org), but are not implemente
   * Socrates
   * unique (u) - not sure (it's become a button skill on the new site, so it's hard to count)
   * jolt (J) - 1 button from old site
-  * wildcard (C) - 8 buttons from old site
+
