@@ -1,4 +1,6 @@
-This page lists all dev sites which are currently active for testing.
+This page lists all pre-ECS dev sites which are currently active for testing.
+
+ECS dev sites should be linked from the open pull request, so find them by browsing to: https://github.com/buttonmen-dev/buttonmen/labels/dev%20site
 
 | PR # | PR description | Dev site creation date | Dev site name/link | Next Step: What | Next Step: Who |
 | :---: | --- | --- | --- | --- | --- |
