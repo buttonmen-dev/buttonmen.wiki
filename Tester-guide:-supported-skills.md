@@ -90,7 +90,7 @@ Skill explanations:
 
 * ? : Mood Swing - These are a subcategory of Swing dice, whose size changes randomly when rerolled. At the very start of the game (and again after any round they lose, just as with normal Swing dice) the player sets the initial size of Mood Swing dice, but from then on whenever they are rolled their size is set randomly to that of a "real-world" die (i.e. 1, 2, 4, 6, 8, 10, 12, 20, or 30 sides) within the range allowable for that Swing type.
 
-* m : Morphing - When a Morphing Die is used in any attack, it changes size, becoming the same size as the die that was captured. It is then re-rolled. Morphing Dice change size every time they capture another die. If a Morphing die is captured, its scoring value is based on its size at the time of capture, and likewise if it remains in a player's dice at the end of a round.
+* m : Morphing - When a Morphing Die is used in any attack against a single target die, it changes size, becoming the same size as the die that was captured. It is then re-rolled. Morphing Dice change size every time they capture another die. If a Morphing die is captured, its scoring value is based on its size at the time of capture; likewise, if it is not captured during a round, its scoring value is based on its size at the end of the round.
     - Dice with both Radioactive and Morphing skills first morph into the size of the captured die, and then decay
 
 * n : Null - When a Null Die participates in any attack, the dice that are captured are worth zero points. Null Dice themselves are worth zero points.  
